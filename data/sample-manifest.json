@@ -1,0 +1,910 @@
+{
+  "source": "https://download.companieshouse.gov.uk/Accounts_Bulk_Data-2026-10-02.zip",
+  "bulkDate": "2026-10-02",
+  "seed": "ukfx-2026",
+  "maxTextChars": 14000,
+  "createdAt": "2026-11-28T16:14:02.242Z",
+  "candidatesScanned": 124,
+  "entries": [
+    {
+      "file": "Prod223_4320_16305618_20260331.html",
+      "companyNumber": "16305618",
+      "periodEnd": "2026-03-31",
+      "split": "train",
+      "textChars": 1705,
+      "truthFields": 5,
+      "sha256": "b06bcc3f992628a7a309435b821b5f6e4f0d4c145125d9eaf97c0750569c72aa"
+    },
+    {
+      "file": "Prod223_4320_03024769_20260331.html",
+      "companyNumber": "03024769",
+      "periodEnd": "2026-03-31",
+      "split": "train",
+      "textChars": 4328,
+      "truthFields": 9,
+      "sha256": "398ee75558d4fa9c48cf1e37d417813e79ef5908359a2ff3514796eae0bd0b81"
+    },
+    {
+      "file": "Prod223_4320_09522959_20260331.html",
+      "companyNumber": "09522959",
+      "periodEnd": "2026-03-31",
+      "split": "train",
+      "textChars": 3535,
+      "truthFields": 7,
+      "sha256": "194411113a8aa8129fb6bc98fac0cc12446d029eae1c4959eaff90441de9a674"
+    },
+    {
+      "file": "Prod223_4320_09430081_20260531.html",
+      "companyNumber": "09430081",
+      "periodEnd": "2026-05-31",
+      "split": "train",
+      "textChars": 1657,
+      "truthFields": 9,
+      "sha256": "787da1d366b4d647b8e58a9845046ea2548daed4a285366e638331d5ba397217"
+    },
+    {
+      "file": "Prod223_4320_09664347_20260731.html",
+      "companyNumber": "09664347",
+      "periodEnd": "2026-07-31",
+      "split": "train",
+      "textChars": 6521,
+      "truthFields": 6,
+      "sha256": "6d835f4ea47aaa943de74e04ee44f8080591cc486f731031bf3c924f35f75003"
+    },
+    {
+      "file": "Prod223_4320_06511717_20251231.html",
+      "companyNumber": "06511717",
+      "periodEnd": "2025-12-31",
+      "split": "train",
+      "textChars": 1992,
+      "truthFields": 8,
+      "sha256": "ccb6113503c00903e0422595bf6965dee1dd85e8bdd91fbf45c27941d586f763"
+    },
+    {
+      "file": "Prod223_4320_SC649106_20251231.html",
+      "companyNumber": "SC649106",
+      "periodEnd": "2025-12-31",
+      "split": "train",
+      "textChars": 2603,
+      "truthFields": 7,
+      "sha256": "bdf1bc6d3e430926f78c26ef5a01b680a6895acb75b3a6c9325f3c833a5b34b6"
+    },
+    {
+      "file": "Prod223_4320_16179749_20260331.html",
+      "companyNumber": "16179749",
+      "periodEnd": "2026-03-31",
+      "split": "train",
+      "textChars": 4143,
+      "truthFields": 7,
+      "sha256": "45f2eacd90d618ee21c724d3fedd0cb3aefc6774c24387c3a59b8cef1b1fdc14"
+    },
+    {
+      "file": "Prod223_4320_15087562_20250831.html",
+      "companyNumber": "15087562",
+      "periodEnd": "2025-08-31",
+      "split": "train",
+      "textChars": 1426,
+      "truthFields": 4,
+      "sha256": "f853a0b47a51586cc082c1a1f3d3ca9ee1ab6270d91335521f5a7f765ddeb5c3"
+    },
+    {
+      "file": "Prod223_4320_16215565_20260131.html",
+      "companyNumber": "16215565",
+      "periodEnd": "2026-01-31",
+      "split": "train",
+      "textChars": 1575,
+      "truthFields": 7,
+      "sha256": "136ac28f87d782f2cd41e254cd9766adb684920766482e7808214c331a29755d"
+    },
+    {
+      "file": "Prod223_4320_16245774_20260228.html",
+      "companyNumber": "16245774",
+      "periodEnd": "2026-02-28",
+      "split": "train",
+      "textChars": 1494,
+      "truthFields": 7,
+      "sha256": "3f1bd76a5ccaf5282377c8ef8dd3d4b142ef9983602ee9e803df21cb21cf525e"
+    },
+    {
+      "file": "Prod223_4320_05460917_20260531.html",
+      "companyNumber": "05460917",
+      "periodEnd": "2026-05-31",
+      "split": "train",
+      "textChars": 3052,
+      "truthFields": 5,
+      "sha256": "a126d4c8c62b5421b53db1450c101082eab1bc9656756f45da5029b857c19abe"
+    },
+    {
+      "file": "Prod223_4320_04513414_20260331.html",
+      "companyNumber": "04513414",
+      "periodEnd": "2026-03-31",
+      "split": "train",
+      "textChars": 13877,
+      "truthFields": 9,
+      "sha256": "6bb934a27f343b219347b3e1555da99da8e1872b68055dc2cd4940541712277c"
+    },
+    {
+      "file": "Prod223_4320_16190660_20260131.html",
+      "companyNumber": "16190660",
+      "periodEnd": "2026-01-31",
+      "split": "train",
+      "textChars": 3144,
+      "truthFields": 11,
+      "sha256": "2d0b5a01c1dbe20a485b3c50ff662b1ed1e80a34350d7738022e9a5284d29458"
+    },
+    {
+      "file": "Prod223_4320_11606119_20251031.html",
+      "companyNumber": "11606119",
+      "periodEnd": "2025-10-31",
+      "split": "train",
+      "textChars": 3531,
+      "truthFields": 8,
+      "sha256": "5ca3d3248a52250edc8f7725f28467e9ec6988ee10a9531fef210f77b148e50d"
+    },
+    {
+      "file": "Prod223_4320_13358853_20260331.html",
+      "companyNumber": "13358853",
+      "periodEnd": "2026-03-31",
+      "split": "train",
+      "textChars": 1913,
+      "truthFields": 8,
+      "sha256": "389a27110b7538eda93ea3605d1bf7359a8a3500e99355ecdbdcbd876300f965"
+    },
+    {
+      "file": "Prod223_4320_16288456_20260331.html",
+      "companyNumber": "16288456",
+      "periodEnd": "2026-03-31",
+      "split": "train",
+      "textChars": 1540,
+      "truthFields": 7,
+      "sha256": "8cbe18c9ca1a49a831b62555ea280f91db53ef69ef8ed174e20e108ca6aff2bd"
+    },
+    {
+      "file": "Prod223_4320_14676274_20260331.html",
+      "companyNumber": "14676274",
+      "periodEnd": "2026-03-31",
+      "split": "train",
+      "textChars": 3725,
+      "truthFields": 7,
+      "sha256": "55f4812191db1ac8313319b5884467c34f234e50d6b2ce936d9f345ef228fc6d"
+    },
+    {
+      "file": "Prod223_4320_13786992_20251231.html",
+      "companyNumber": "13786992",
+      "periodEnd": "2025-12-31",
+      "split": "train",
+      "textChars": 1665,
+      "truthFields": 9,
+      "sha256": "d6d7ce9bb698478f4b3138e1ccc05b3455f0b09420f781f269652c1fc8bd1f7d"
+    },
+    {
+      "file": "Prod223_4320_10524713_20251231.html",
+      "companyNumber": "10524713",
+      "periodEnd": "2025-12-31",
+      "split": "train",
+      "textChars": 2073,
+      "truthFields": 7,
+      "sha256": "5c03703ff56d201cf6f7c27e428e56dba42dd8bfb84f742ddea15433839c2c34"
+    },
+    {
+      "file": "Prod223_4320_SC446308_20260331.html",
+      "companyNumber": "SC446308",
+      "periodEnd": "2026-03-31",
+      "split": "train",
+      "textChars": 5851,
+      "truthFields": 7,
+      "sha256": "8edf1785cd1f50126eb888e44c8a29ab4879936928bda91b32ce8ec0f3ef47cd"
+    },
+    {
+      "file": "Prod223_4320_11048788_20260731.html",
+      "companyNumber": "11048788",
+      "periodEnd": "2026-07-31",
+      "split": "train",
+      "textChars": 1669,
+      "truthFields": 7,
+      "sha256": "9972554871e0e55bbbf7a82bc3788347d9b6c3ca70b78f40b8c839e55bdafe51"
+    },
+    {
+      "file": "Prod223_4320_11795406_20260331.html",
+      "companyNumber": "11795406",
+      "periodEnd": "2026-03-31",
+      "split": "train",
+      "textChars": 8745,
+      "truthFields": 5,
+      "sha256": "c3da1a637d8c8b250c3cd3b4720e36628bcea9116241f05127e2291a59249776"
+    },
+    {
+      "file": "Prod223_4320_01935239_20260430.html",
+      "companyNumber": "01935239",
+      "periodEnd": "2026-04-30",
+      "split": "train",
+      "textChars": 8508,
+      "truthFields": 8,
+      "sha256": "7b1efdeceb06f4c61a5decd5ab7750100b31e4e4f421a9eac513f352c19e9d07"
+    },
+    {
+      "file": "Prod223_4320_12754045_20260731.html",
+      "companyNumber": "12754045",
+      "periodEnd": "2026-07-31",
+      "split": "train",
+      "textChars": 2385,
+      "truthFields": 5,
+      "sha256": "d24c957f2ed169303f8ada14150ca8da75b975bd67c9ed1fe6f4c501a0e0d1b2"
+    },
+    {
+      "file": "Prod223_4320_OC443195_20251231.html",
+      "companyNumber": "OC443195",
+      "periodEnd": "2025-12-31",
+      "split": "train",
+      "textChars": 12738,
+      "truthFields": 8,
+      "sha256": "8d53d1565a8f7f0f689ae17e55af88eedebe211f556950e3755ab35c3a3f09fa"
+    },
+    {
+      "file": "Prod223_4320_16490348_20260630.html",
+      "companyNumber": "16490348",
+      "periodEnd": "2026-06-30",
+      "split": "train",
+      "textChars": 2107,
+      "truthFields": 4,
+      "sha256": "b5d11515e53378ad111f032102a67ee3083d02be079d7e7ecafc11fed90afbfc"
+    },
+    {
+      "file": "Prod223_4320_14305765_20251231.html",
+      "companyNumber": "14305765",
+      "periodEnd": "2025-12-31",
+      "split": "train",
+      "textChars": 7180,
+      "truthFields": 9,
+      "sha256": "92816539fa0dcfdc10675401b602d611885ff83ceff29c628616f9be426d6361"
+    },
+    {
+      "file": "Prod223_4320_15532720_20260331.html",
+      "companyNumber": "15532720",
+      "periodEnd": "2026-03-31",
+      "split": "train",
+      "textChars": 4980,
+      "truthFields": 7,
+      "sha256": "bf5f1afe1aebd53533a00ee3f1a1b52c2a855fdcbed5507210aae02216ea3481"
+    },
+    {
+      "file": "Prod223_4320_14604954_20260131.html",
+      "companyNumber": "14604954",
+      "periodEnd": "2026-01-31",
+      "split": "train",
+      "textChars": 3126,
+      "truthFields": 6,
+      "sha256": "6780c7cde9bdd9074595c58f70017434cfb1b7248249e626c359b4a7d97c381f"
+    },
+    {
+      "file": "Prod223_4320_SC823178_20260930.html",
+      "companyNumber": "SC823178",
+      "periodEnd": "2026-09-30",
+      "split": "dev",
+      "textChars": 4716,
+      "truthFields": 11,
+      "sha256": "0db885f006a2c92d44d2bfa590154516248ecbe057c8f108689141bd5d467847"
+    },
+    {
+      "file": "Prod223_4320_10940669_20260731.html",
+      "companyNumber": "10940669",
+      "periodEnd": "2026-07-31",
+      "split": "dev",
+      "textChars": 1605,
+      "truthFields": 6,
+      "sha256": "1002506939144f370ea63afa2e585720ba7d0bcb188e3f806396a9d8cb4d1316"
+    },
+    {
+      "file": "Prod223_4320_13135785_20260131.html",
+      "companyNumber": "13135785",
+      "periodEnd": "2026-01-31",
+      "split": "dev",
+      "textChars": 4135,
+      "truthFields": 8,
+      "sha256": "98a09cb958a7b62d48ee9db8847283faf5003442e689a0b1a7d31fa0608b4304"
+    },
+    {
+      "file": "Prod223_4320_16161696_20260131.html",
+      "companyNumber": "16161696",
+      "periodEnd": "2026-01-31",
+      "split": "dev",
+      "textChars": 4896,
+      "truthFields": 7,
+      "sha256": "986f299d731e4c1a284e018936cca79ceb321b5bea663d42fdf48704795e084b"
+    },
+    {
+      "file": "Prod223_4320_12369991_20251231.html",
+      "companyNumber": "12369991",
+      "periodEnd": "2025-12-31",
+      "split": "dev",
+      "textChars": 7579,
+      "truthFields": 10,
+      "sha256": "da63c983992d8a50d566bf8fe43876ea84de08204f6f8cc2929efb32f00b9bef"
+    },
+    {
+      "file": "Prod223_4320_08373811_20260131.html",
+      "companyNumber": "08373811",
+      "periodEnd": "2026-01-31",
+      "split": "dev",
+      "textChars": 10945,
+      "truthFields": 7,
+      "sha256": "a04d4c2d5065df5ab3a6cf33819d1d179a521184f6e6d4bda925ae0e27fe0924"
+    },
+    {
+      "file": "Prod223_4320_10814698_20260630.html",
+      "companyNumber": "10814698",
+      "periodEnd": "2026-06-30",
+      "split": "dev",
+      "textChars": 7674,
+      "truthFields": 7,
+      "sha256": "cf3a2ecc2252ee5616a88bcf773b8884b2123e46498607e1f4f3001946522ad5"
+    },
+    {
+      "file": "Prod223_4320_SC636692_20260131.html",
+      "companyNumber": "SC636692",
+      "periodEnd": "2026-01-31",
+      "split": "dev",
+      "textChars": 1723,
+      "truthFields": 7,
+      "sha256": "5a25ee9818c85db915c7936590f943d1005502651c509fbfa95945a19545205a"
+    },
+    {
+      "file": "Prod223_4320_09920975_20251231.html",
+      "companyNumber": "09920975",
+      "periodEnd": "2025-12-31",
+      "split": "dev",
+      "textChars": 1590,
+      "truthFields": 6,
+      "sha256": "f33ee75d4b5f25054fc69092de6b797cd68928169b70c37ea8c91f9e8a676e1a"
+    },
+    {
+      "file": "Prod223_4320_14028543_20260331.html",
+      "companyNumber": "14028543",
+      "periodEnd": "2026-03-31",
+      "split": "dev",
+      "textChars": 1654,
+      "truthFields": 6,
+      "sha256": "505d83ca21fa58886e92f66e62463648708ada8ddab38cb2ed19143882aae6f2"
+    },
+    {
+      "file": "Prod223_4320_07557330_20251231.html",
+      "companyNumber": "07557330",
+      "periodEnd": "2025-12-31",
+      "split": "dev",
+      "textChars": 1527,
+      "truthFields": 7,
+      "sha256": "8b5da964ac857b690c7702f0123db2161096d0978fd78d4e8ab899ac98d96e27"
+    },
+    {
+      "file": "Prod223_4320_16199462_20260331.html",
+      "companyNumber": "16199462",
+      "periodEnd": "2026-03-31",
+      "split": "dev",
+      "textChars": 2632,
+      "truthFields": 6,
+      "sha256": "8b12c859fc228aa5f2d20b6fa2851cadcb9cd9b09adab2c125aee07a23799f5e"
+    },
+    {
+      "file": "Prod223_4320_12886264_20250930.html",
+      "companyNumber": "12886264",
+      "periodEnd": "2025-09-30",
+      "split": "dev",
+      "textChars": 3069,
+      "truthFields": 4,
+      "sha256": "f9652380a5fc993a7d8ee7ab9adcdd5c06dfd451b2f7d6d2c5ab7d5bba056cba"
+    },
+    {
+      "file": "Prod223_4320_OC376463_20251231.html",
+      "companyNumber": "OC376463",
+      "periodEnd": "2025-12-31",
+      "split": "dev",
+      "textChars": 8741,
+      "truthFields": 5,
+      "sha256": "7b7e0c1d7a2db8cd1cb184bbfc66762b112f70ffb2e418ddf525a6ff810ed9bc"
+    },
+    {
+      "file": "Prod223_4320_14836594_20251231.html",
+      "companyNumber": "14836594",
+      "periodEnd": "2025-12-31",
+      "split": "dev",
+      "textChars": 7553,
+      "truthFields": 7,
+      "sha256": "f3db8b6348beeee4b5224533caab3fb98239fe5595322c79e844090ed51fc826"
+    },
+    {
+      "file": "Prod223_4320_12286535_20251231.html",
+      "companyNumber": "12286535",
+      "periodEnd": "2025-12-31",
+      "split": "dev",
+      "textChars": 3496,
+      "truthFields": 8,
+      "sha256": "503070074d700bd473d1293ebe86df04e99acee5f9f686d353126cfa79df0fa4"
+    },
+    {
+      "file": "Prod223_4320_09081722_20260630.html",
+      "companyNumber": "09081722",
+      "periodEnd": "2026-06-30",
+      "split": "dev",
+      "textChars": 2196,
+      "truthFields": 7,
+      "sha256": "7f63e6a24d9ca722c4e4eeefae5c9d74567a6e7127403482c67e7436c61b1e5f"
+    },
+    {
+      "file": "Prod223_4320_10417625_20251031.html",
+      "companyNumber": "10417625",
+      "periodEnd": "2025-10-31",
+      "split": "dev",
+      "textChars": 1788,
+      "truthFields": 7,
+      "sha256": "fe71e4ab51d4121b3fff26bfb83d980e9eb82088e6a428770035b458ad5c2abd"
+    },
+    {
+      "file": "Prod223_4320_15452904_20260331.html",
+      "companyNumber": "15452904",
+      "periodEnd": "2026-03-31",
+      "split": "dev",
+      "textChars": 1625,
+      "truthFields": 7,
+      "sha256": "588942cb46a899041fa18b6cd1604de2b3c4a5477f00949fd866426b1dcd91bd"
+    },
+    {
+      "file": "Prod223_4320_16160464_20260131.html",
+      "companyNumber": "16160464",
+      "periodEnd": "2026-01-31",
+      "split": "dev",
+      "textChars": 6102,
+      "truthFields": 6,
+      "sha256": "9575a8b20c5e633fbf46a1950da5db392aa765506038f17b5073b80187d0566c"
+    },
+    {
+      "file": "Prod223_4320_12874062_20250930.html",
+      "companyNumber": "12874062",
+      "periodEnd": "2025-09-30",
+      "split": "dev",
+      "textChars": 2702,
+      "truthFields": 6,
+      "sha256": "18576156da49a92f5f9bac2b3cb91edd1ac2e86b2b46fa8f8304df443ce0946d"
+    },
+    {
+      "file": "Prod223_4320_16189625_20260131.html",
+      "companyNumber": "16189625",
+      "periodEnd": "2026-01-31",
+      "split": "dev",
+      "textChars": 1552,
+      "truthFields": 9,
+      "sha256": "ec960b5ef60a4093a7631b6dea56f184406d2be1080e17388a5cc676017b17a2"
+    },
+    {
+      "file": "Prod223_4320_05780165_20260430.html",
+      "companyNumber": "05780165",
+      "periodEnd": "2026-04-30",
+      "split": "dev",
+      "textChars": 1637,
+      "truthFields": 6,
+      "sha256": "c57646f5ddc8d8461e29866a0d94fc9d696e9d11e5f2215b5eae479e5a3b936f"
+    },
+    {
+      "file": "Prod223_4320_08589807_20260331.html",
+      "companyNumber": "08589807",
+      "periodEnd": "2026-03-31",
+      "split": "dev",
+      "textChars": 8789,
+      "truthFields": 10,
+      "sha256": "5937b89b85cd89bb47265a76cb269099bdb58248372cd62289fd0a595889feba"
+    },
+    {
+      "file": "Prod223_4320_07682379_20250629.html",
+      "companyNumber": "07682379",
+      "periodEnd": "2025-06-29",
+      "split": "dev",
+      "textChars": 5404,
+      "truthFields": 10,
+      "sha256": "08f9e5e22a972d3ac5458781a59ca96fd1e4d044c09e11ca3fec1dac523a703e"
+    },
+    {
+      "file": "Prod223_4320_14679099_20260228.html",
+      "companyNumber": "14679099",
+      "periodEnd": "2026-02-28",
+      "split": "dev",
+      "textChars": 1482,
+      "truthFields": 7,
+      "sha256": "2d9df895e95a608e26c582202e2793ee56d7ef4637847d43894353f80acb2ae9"
+    },
+    {
+      "file": "Prod223_4320_15507471_20260331.html",
+      "companyNumber": "15507471",
+      "periodEnd": "2026-03-31",
+      "split": "dev",
+      "textChars": 8513,
+      "truthFields": 7,
+      "sha256": "8af93fcdaa466747ec51a9c01b87cf36cf63c1767ae6074474f71cb927d1df58"
+    },
+    {
+      "file": "Prod223_4320_15954209_20260930.html",
+      "companyNumber": "15954209",
+      "periodEnd": "2026-09-30",
+      "split": "dev",
+      "textChars": 1586,
+      "truthFields": 9,
+      "sha256": "7bf54e4a9aa9780ecf6ae0adaa520ff7695374e00bac488bdd0a8589f219c59e"
+    },
+    {
+      "file": "Prod223_4320_13163536_20260131.html",
+      "companyNumber": "13163536",
+      "periodEnd": "2026-01-31",
+      "split": "dev",
+      "textChars": 1417,
+      "truthFields": 6,
+      "sha256": "088a79b54a4793d8f882b48d06f7f6b66d07dac62d817302f1c9cc239e3ec8a5"
+    },
+    {
+      "file": "Prod223_4320_01883575_20260531.html",
+      "companyNumber": "01883575",
+      "periodEnd": "2026-05-31",
+      "split": "dev",
+      "textChars": 3232,
+      "truthFields": 6,
+      "sha256": "712a4e2ece1cab60bae52eeb0391dd444eae582824719ddbf3c63eff04ce9cee"
+    },
+    {
+      "file": "Prod223_4320_10632518_20260228.html",
+      "companyNumber": "10632518",
+      "periodEnd": "2026-02-28",
+      "split": "test",
+      "textChars": 8430,
+      "truthFields": 9,
+      "sha256": "f73c317c7d0b3e3169b4448ad47f6eff8ac2dd9349d11e1dd298dbf7a31d1851"
+    },
+    {
+      "file": "Prod223_4320_SC209251_20260731.html",
+      "companyNumber": "SC209251",
+      "periodEnd": "2026-07-31",
+      "split": "test",
+      "textChars": 7910,
+      "truthFields": 7,
+      "sha256": "3bd89edc7a62c994d95e7ece991a87c318e5f02f36baf4187393c300e3ea65c7"
+    },
+    {
+      "file": "Prod223_4320_SC832978_20260131.html",
+      "companyNumber": "SC832978",
+      "periodEnd": "2026-01-31",
+      "split": "test",
+      "textChars": 1346,
+      "truthFields": 6,
+      "sha256": "7b3a92a7c0de6538b284ebbd30106336f8be00ea1c8ea7ff60557a9ab4fc9b89"
+    },
+    {
+      "file": "Prod223_4320_NI731835_20260731.html",
+      "companyNumber": "NI731835",
+      "periodEnd": "2026-07-31",
+      "split": "test",
+      "textChars": 4715,
+      "truthFields": 5,
+      "sha256": "e942b2e730da07acfb0744815934c843e48ee038b7cffd9bd1ff8d3f8a87c887"
+    },
+    {
+      "file": "Prod223_4320_NI725068_20260131.html",
+      "companyNumber": "NI725068",
+      "periodEnd": "2026-01-31",
+      "split": "test",
+      "textChars": 1566,
+      "truthFields": 9,
+      "sha256": "55db3847a1577b511a42a4fa1209444151c4a499e64c96cc12e723dcfd68d149"
+    },
+    {
+      "file": "Prod223_4320_06361663_20251231.html",
+      "companyNumber": "06361663",
+      "periodEnd": "2025-12-31",
+      "split": "test",
+      "textChars": 1506,
+      "truthFields": 6,
+      "sha256": "96a62e990f39b88476b82f8794846a1260466a4279aa421482671439e987c5a2"
+    },
+    {
+      "file": "Prod223_4320_15260413_20251130.html",
+      "companyNumber": "15260413",
+      "periodEnd": "2025-11-30",
+      "split": "test",
+      "textChars": 2099,
+      "truthFields": 6,
+      "sha256": "85349b51b34722a626c3461281892d24bcf8cfaa0ee2c6f820fc5c2f6cb2284a"
+    },
+    {
+      "file": "Prod223_4320_15809227_20250630.html",
+      "companyNumber": "15809227",
+      "periodEnd": "2025-06-30",
+      "split": "test",
+      "textChars": 1363,
+      "truthFields": 6,
+      "sha256": "c1bae20eb24ff93299b78854571ae23d07b129fa05d0436614202344b1c907d8"
+    },
+    {
+      "file": "Prod223_4320_07102927_20251231.html",
+      "companyNumber": "07102927",
+      "periodEnd": "2025-12-31",
+      "split": "test",
+      "textChars": 3561,
+      "truthFields": 9,
+      "sha256": "ba1b77f8b8eb22b5ed34107c0dd681343771f7f9a9e5fe44f5b439b42c34b3a9"
+    },
+    {
+      "file": "Prod223_4320_13615438_20250930.html",
+      "companyNumber": "13615438",
+      "periodEnd": "2025-09-30",
+      "split": "test",
+      "textChars": 7231,
+      "truthFields": 7,
+      "sha256": "2d5df62fd0d4288cfab20ed98c32f08faa2a7045118424d2aed3e8d1c8f5c27f"
+    },
+    {
+      "file": "Prod223_4320_04038129_20251231.html",
+      "companyNumber": "04038129",
+      "periodEnd": "2025-12-31",
+      "split": "test",
+      "textChars": 1758,
+      "truthFields": 7,
+      "sha256": "a51d0e9d310849680f52afbf1182d9c04a71f70ac5b9a503e1866a6ab9ffd676"
+    },
+    {
+      "file": "Prod223_4320_16750650_20260930.html",
+      "companyNumber": "16750650",
+      "periodEnd": "2026-09-30",
+      "split": "test",
+      "textChars": 1926,
+      "truthFields": 7,
+      "sha256": "fa5381027026e0f0d8bcec92fc94c9237d521d3df91ebceff84718519645ba38"
+    },
+    {
+      "file": "Prod223_4320_10618851_20260228.html",
+      "companyNumber": "10618851",
+      "periodEnd": "2026-02-28",
+      "split": "test",
+      "textChars": 2327,
+      "truthFields": 7,
+      "sha256": "3e4e4d087ef4a424a498199a550df6227d687b869b8224dd71199a0c90fbbb10"
+    },
+    {
+      "file": "Prod223_4320_12483018_20260228.html",
+      "companyNumber": "12483018",
+      "periodEnd": "2026-02-28",
+      "split": "test",
+      "textChars": 7305,
+      "truthFields": 7,
+      "sha256": "909f4c420eedaeba79dcca09d5ccb11ac57ac08c254bf605074ceba846b613e2"
+    },
+    {
+      "file": "Prod223_4320_15322842_20251231.html",
+      "companyNumber": "15322842",
+      "periodEnd": "2025-12-31",
+      "split": "test",
+      "textChars": 1452,
+      "truthFields": 6,
+      "sha256": "cfae9594c6e099f934313819876bd8ce98087603895c4d0e78715047884b5e23"
+    },
+    {
+      "file": "Prod223_4320_09535790_20260331.html",
+      "companyNumber": "09535790",
+      "periodEnd": "2026-03-31",
+      "split": "test",
+      "textChars": 4258,
+      "truthFields": 5,
+      "sha256": "f978de60d5aa7ce6d508ec0864bd12ea6e5364343607317fc37efb46fc481094"
+    },
+    {
+      "file": "Prod223_4320_12789224_20250531.html",
+      "companyNumber": "12789224",
+      "periodEnd": "2025-05-31",
+      "split": "test",
+      "textChars": 6927,
+      "truthFields": 6,
+      "sha256": "a9d605a5aea2e22a8d0fa6de0216a28c2d3bc2cf1a7dfc9b9ce7240a85696aed"
+    },
+    {
+      "file": "Prod223_4320_10921552_20260831.html",
+      "companyNumber": "10921552",
+      "periodEnd": "2026-08-31",
+      "split": "test",
+      "textChars": 2416,
+      "truthFields": 6,
+      "sha256": "691ccc3aac4725ccb8771aa989dbd9620d08a1c9f2e1bf1d0a952d41c821d0d6"
+    },
+    {
+      "file": "Prod223_4320_13948592_20251231.html",
+      "companyNumber": "13948592",
+      "periodEnd": "2025-12-31",
+      "split": "test",
+      "textChars": 2130,
+      "truthFields": 7,
+      "sha256": "fd016dac44eb00f60440eceee421eabc534af1cc2945fe50420e7707022030ac"
+    },
+    {
+      "file": "Prod223_4320_10211180_20260331.html",
+      "companyNumber": "10211180",
+      "periodEnd": "2026-03-31",
+      "split": "test",
+      "textChars": 9232,
+      "truthFields": 9,
+      "sha256": "00906aae9caebfcf8c914547d3fe0f81df13f944753c8fe60afb2802581255a6"
+    },
+    {
+      "file": "Prod223_4320_09562482_20260430.html",
+      "companyNumber": "09562482",
+      "periodEnd": "2026-04-30",
+      "split": "test",
+      "textChars": 3849,
+      "truthFields": 6,
+      "sha256": "31d4cfe5c4b7ccb9df63eeaedb7e20bdddc09b59c0a77e2d97e251291a872af0"
+    },
+    {
+      "file": "Prod223_4320_03265694_20260331.html",
+      "companyNumber": "03265694",
+      "periodEnd": "2026-03-31",
+      "split": "test",
+      "textChars": 2725,
+      "truthFields": 6,
+      "sha256": "f396f7786e4771c2500fbcc76d8e07f0d19cdbd01ab7235be917ab1455ae33d4"
+    },
+    {
+      "file": "Prod223_4320_13449269_20260630.html",
+      "companyNumber": "13449269",
+      "periodEnd": "2026-06-30",
+      "split": "test",
+      "textChars": 12326,
+      "truthFields": 9,
+      "sha256": "fe2f39f07c9463956c5716560045fb2cd81a96cee28fbc50cf05d220f3e91207"
+    },
+    {
+      "file": "Prod223_4320_16054597_20260430.html",
+      "companyNumber": "16054597",
+      "periodEnd": "2026-04-30",
+      "split": "test",
+      "textChars": 3319,
+      "truthFields": 6,
+      "sha256": "8c9c7b3bd4e87cec0979ed5f75e8a199d2d0dbaff0dbb44d1105868c10e13d86"
+    },
+    {
+      "file": "Prod223_4320_12328322_20251231.html",
+      "companyNumber": "12328322",
+      "periodEnd": "2025-12-31",
+      "split": "test",
+      "textChars": 6845,
+      "truthFields": 7,
+      "sha256": "53cc5ef59c73d1b68e7158b22f2ef12b3d90c6e5d9c26d50cacb58258cad5985"
+    },
+    {
+      "file": "Prod223_4320_12448808_20260228.html",
+      "companyNumber": "12448808",
+      "periodEnd": "2026-02-28",
+      "split": "test",
+      "textChars": 2199,
+      "truthFields": 7,
+      "sha256": "d38ef20408f764e22e2e5c14b1ab170a28b9d082aa6e40f248976c366aee8c10"
+    },
+    {
+      "file": "Prod223_4320_15523731_20260228.html",
+      "companyNumber": "15523731",
+      "periodEnd": "2026-02-28",
+      "split": "test",
+      "textChars": 11551,
+      "truthFields": 7,
+      "sha256": "78dd9604ad7e23f4f6a3588ef5f73b8488f4eba6737a45cbbc32e71de1211698"
+    },
+    {
+      "file": "Prod223_4320_13678391_20251231.html",
+      "companyNumber": "13678391",
+      "periodEnd": "2025-12-31",
+      "split": "test",
+      "textChars": 1610,
+      "truthFields": 7,
+      "sha256": "31a8d2de2b42f5792787d6274ec392765a52f8e3507879c236e0f634c8257ad0"
+    },
+    {
+      "file": "Prod223_4320_14530888_20251231.html",
+      "companyNumber": "14530888",
+      "periodEnd": "2025-12-31",
+      "split": "test",
+      "textChars": 1611,
+      "truthFields": 9,
+      "sha256": "5350b50f184f4680193fd758476276f3ebc7955487aed7b22ef5b4687c28c2bd"
+    },
+    {
+      "file": "Prod223_4320_SC532379_20260331.html",
+      "companyNumber": "SC532379",
+      "periodEnd": "2026-03-31",
+      "split": "test",
+      "textChars": 2273,
+      "truthFields": 7,
+      "sha256": "4e482eb762f2a3f6303a20f1b6060d034984174c52490500d30e5b2409122170"
+    },
+    {
+      "file": "Prod223_4320_SC481521_20260731.html",
+      "companyNumber": "SC481521",
+      "periodEnd": "2026-07-31",
+      "split": "test",
+      "textChars": 2925,
+      "truthFields": 8,
+      "sha256": "a196ce15c7f850dbb693c8734f142155dfc295bcb3dcfa7a41f7ac6519bbecb4"
+    },
+    {
+      "file": "Prod223_4320_16182977_20260131.html",
+      "companyNumber": "16182977",
+      "periodEnd": "2026-01-31",
+      "split": "test",
+      "textChars": 4628,
+      "truthFields": 6,
+      "sha256": "73bb905d19bb66c18ff08f77402841b7858dcbaddad582194f456001c7d2c56b"
+    },
+    {
+      "file": "Prod223_4320_14069913_20260430.html",
+      "companyNumber": "14069913",
+      "periodEnd": "2026-04-30",
+      "split": "test",
+      "textChars": 1599,
+      "truthFields": 8,
+      "sha256": "9faf2e417980dd807608855c11a958541a998126758e01eb4f45eff747194348"
+    },
+    {
+      "file": "Prod223_4320_11777349_20260131.html",
+      "companyNumber": "11777349",
+      "periodEnd": "2026-01-31",
+      "split": "test",
+      "textChars": 2568,
+      "truthFields": 6,
+      "sha256": "c77207386cc85ecb49f065572c4f5be1067e3805aa28894eda4538f0c8431d8c"
+    },
+    {
+      "file": "Prod223_4320_06119328_20260331.html",
+      "companyNumber": "06119328",
+      "periodEnd": "2026-03-31",
+      "split": "test",
+      "textChars": 7736,
+      "truthFields": 10,
+      "sha256": "f60af8f13b43b17ad896e52aabeb06424be2b8d95b3d14a39ff096ccf269c6a8"
+    },
+    {
+      "file": "Prod223_4320_08068323_20260531.html",
+      "companyNumber": "08068323",
+      "periodEnd": "2026-05-31",
+      "split": "test",
+      "textChars": 7570,
+      "truthFields": 8,
+      "sha256": "6ad1a269f760c56b43db7563f2c83ae1d367f82c5ad894113c5fc3cc5bd569f1"
+    },
+    {
+      "file": "Prod223_4320_16166572_20260131.html",
+      "companyNumber": "16166572",
+      "periodEnd": "2026-01-31",
+      "split": "test",
+      "textChars": 1723,
+      "truthFields": 5,
+      "sha256": "16d4f4f86e79ed9251ffae40d7704ce6ce58ff376e8d7c71fc601cce3dae06f4"
+    },
+    {
+      "file": "Prod223_4320_11910467_20260131.html",
+      "companyNumber": "11910467",
+      "periodEnd": "2026-01-31",
+      "split": "test",
+      "textChars": 8009,
+      "truthFields": 7,
+      "sha256": "2f055e0e9d50b1b12b1c50ec9d549091d76d111b74fe6152d225292f6a7e79d3"
+    },
+    {
+      "file": "Prod223_4320_13087164_20251231.html",
+      "companyNumber": "13087164",
+      "periodEnd": "2025-12-31",
+      "split": "test",
+      "textChars": 1398,
+      "truthFields": 5,
+      "sha256": "bd8526bc364230a14cd90a6d1404dc2631d59a167160e0e788c5bf0528163d92"
+    },
+    {
+      "file": "Prod223_4320_09513128_20260331.html",
+      "companyNumber": "09513128",
+      "periodEnd": "2026-03-31",
+      "split": "test",
+      "textChars": 2773,
+      "truthFields": 6,
+      "sha256": "fe46dfcc2c45f3075d1eda86b5f7724d1215c880f89d511ab0de038bb19ab321"
+    }
+  ]
+}

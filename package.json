@@ -1,0 +1,63 @@
+{
+  "name": "uk-filings-extractor",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local Gemma 4 extraction of structured figures from UK Companies House accounts, checked by deterministic accounting validators and scored against iXBRL ground truth.",
+  "keywords": [
+    "companies-house",
+    "ixbrl",
+    "gemma",
+    "ollama",
+    "llm",
+    "document-extraction",
+    "ocr",
+    "uk-accounts",
+    "typescript",
+    "structured-output"
+  ],
+  "author": {
+    "name": "hroarr28",
+    "url": "https://github.com/hroarr28"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hroarr28/uk-filings-extractor.git"
+  },
+  "bugs": {
+    "url": "https://github.com/hroarr28/uk-filings-extractor/issues"
+  },
+  "homepage": "https://github.com/hroarr28/uk-filings-extractor#readme",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "ukfx": "dist/cli.js"
+  },
+  "scripts": {
+    "cli": "tsx src/cli.ts",
+    "fetch-sample": "tsx src/cli.ts fetch-sample",
+    "extract": "tsx src/cli.ts extract",
+    "eval": "tsx src/cli.ts eval",
+    "tune": "tsx src/cli.ts tune",
+    "report": "tsx src/cli.ts report",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "vitest run",
+    "build": "tsc -p tsconfig.build.json",
+    "format": "prettier --write src test",
+    "format:check": "prettier --check src test",
+    "check": "npm run typecheck && npm run format:check && npm test && npm run build"
+  },
+  "dependencies": {
+    "htmlparser2": "^12.0.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "prettier": "^3.10.1",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}

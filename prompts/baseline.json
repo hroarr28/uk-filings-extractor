@@ -1,0 +1,9 @@
+{
+  "version": 0,
+  "guidance": [],
+  "options": {
+    "repairOnValidationFailure": false,
+    "dropUngroundedNumbers": false
+  },
+  "notes": "Baseline: field definitions only, no extra rules, no validator-driven repair."
+}

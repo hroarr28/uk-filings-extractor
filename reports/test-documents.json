@@ -1,0 +1,933 @@
+{
+  "baseline": [
+    {
+      "file": "Prod223_4320_10632518_20260228.html",
+      "split": "test",
+      "scored": 13,
+      "correct": 13,
+      "wrongFields": [],
+      "validatorsPassed": true,
+      "failedChecks": [],
+      "repaired": false,
+      "seconds": 64.5
+    },
+    {
+      "file": "Prod223_4320_SC209251_20260731.html",
+      "split": "test",
+      "scored": 11,
+      "correct": 11,
+      "wrongFields": [],
+      "validatorsPassed": true,
+      "failedChecks": [],
+      "repaired": false,
+      "seconds": 64.5
+    },
+    {
+      "file": "Prod223_4320_SC832978_20260131.html",
+      "split": "test",
+      "scored": 11,
+      "correct": 11,
+      "wrongFields": [],
+      "validatorsPassed": true,
+      "failedChecks": [],
+      "repaired": false,
+      "seconds": 33.7
+    },
+    {
+      "file": "Prod223_4320_NI731835_20260731.html",
+      "split": "test",
+      "scored": 10,
+      "correct": 10,
+      "wrongFields": [],
+      "validatorsPassed": true,
+      "failedChecks": [],
+      "repaired": false,
+      "seconds": 48.5
+    },
+    {
+      "file": "Prod223_4320_NI725068_20260131.html",
+      "split": "test",
+      "scored": 14,
+      "correct": 14,
+      "wrongFields": [],
+      "validatorsPassed": true,
+      "failedChecks": [],
+      "repaired": false,
+      "seconds": 36.8
+    },
+    {
+      "file": "Prod223_4320_06361663_20251231.html",
+      "split": "test",
+      "scored": 10,
+      "correct": 10,
+      "wrongFields": [],
+      "validatorsPassed": true,
+      "failedChecks": [],
+      "repaired": false,
+      "seconds": 34.5
+    },
+    {
+      "file": "Prod223_4320_15260413_20251130.html",
+      "split": "test",
+      "scored": 11,
+      "correct": 11,
+      "wrongFields": [],
+      "validatorsPassed": true,
+      "failedChecks": [],
+      "repaired": false,
+      "seconds": 36.8
+    },
+    {
+      "file": "Prod223_4320_15809227_20250630.html",
+      "split": "test",
+      "scored": 11,
+      "correct": 11,
+      "wrongFields": [],
+      "validatorsPassed": true,
+      "failedChecks": [],
+      "repaired": false,
+      "seconds": 36
+    },
+    {
+      "file": "Prod223_4320_07102927_20251231.html",
+      "split": "test",
+      "scored": 14,
+      "correct": 14,
+      "wrongFields": [],
+      "validatorsPassed": true,
+      "failedChecks": [],
+      "repaired": false,
+      "seconds": 45.3
+    },
+    {
+      "file": "Prod223_4320_13615438_20250930.html",
+      "split": "test",
+      "scored": 10,
+      "correct": 10,
+      "wrongFields": [],
+      "validatorsPassed": true,
+      "failedChecks": [],
+      "repaired": false,
+      "seconds": 57.8
+    },
+    {
+      "file": "Prod223_4320_04038129_20251231.html",
+      "split": "test",
+      "scored": 11,
+      "correct": 11,
+      "wrongFields": [],
+      "validatorsPassed": true,
+      "failedChecks": [],
+      "repaired": false,
+      "seconds": 39
+    },
+    {
+      "file": "Prod223_4320_16750650_20260930.html",
+      "split": "test",
+      "scored": 12,
+      "correct": 11,
+      "wrongFields": [
+        "creditorsAfterOneYear"
+      ],
+      "validatorsPassed": true,
+      "failedChecks": [],
+      "repaired": false,
+      "seconds": 36.9
+    },
+    {
+      "file": "Prod223_4320_10618851_20260228.html",
+      "split": "test",
+      "scored": 10,
+      "correct": 10,
+      "wrongFields": [],
+      "validatorsPassed": false,
+      "failedChecks": [
+        "net-current-assets",
+        "net-assets"
+      ],
+      "repaired": false,
+      "seconds": 41.3
+    },
+    {
+      "file": "Prod223_4320_12483018_20260228.html",
+      "split": "test",
+      "scored": 10,
+      "correct": 10,
+      "wrongFields": [],
+      "validatorsPassed": true,
+      "failedChecks": [],
+      "repaired": false,
+      "seconds": 59.8
+    },
+    {
+      "file": "Prod223_4320_15322842_20251231.html",
+      "split": "test",
+      "scored": 11,
+      "correct": 11,
+      "wrongFields": [],
+      "validatorsPassed": true,
+      "failedChecks": [],
+      "repaired": false,
+      "seconds": 33.2
+    },
+    {
+      "file": "Prod223_4320_09535790_20260331.html",
+      "split": "test",
+      "scored": 10,
+      "correct": 10,
+      "wrongFields": [],
+      "validatorsPassed": false,
+      "failedChecks": [
+        "total-assets-less-current-liabilities",
+        "net-assets",
+        "numbers-grounded"
+      ],
+      "repaired": false,
+      "seconds": 44.5
+    },
+    {
+      "file": "Prod223_4320_12789224_20250531.html",
+      "split": "test",
+      "scored": 9,
+      "correct": 9,
+      "wrongFields": [],
+      "validatorsPassed": true,
+      "failedChecks": [],
+      "repaired": false,
+      "seconds": 57
+    },
+    {
+      "file": "Prod223_4320_10921552_20260831.html",
+      "split": "test",
+      "scored": 10,
+      "correct": 10,
+      "wrongFields": [],
+      "validatorsPassed": true,
+      "failedChecks": [],
+      "repaired": false,
+      "seconds": 38.4
+    },
+    {
+      "file": "Prod223_4320_13948592_20251231.html",
+      "split": "test",
+      "scored": 12,
+      "correct": 12,
+      "wrongFields": [],
+      "validatorsPassed": false,
+      "failedChecks": [
+        "net-current-assets"
+      ],
+      "repaired": false,
+      "seconds": 39.9
+    },
+    {
+      "file": "Prod223_4320_10211180_20260331.html",
+      "split": "test",
+      "scored": 13,
+      "correct": 13,
+      "wrongFields": [],
+      "validatorsPassed": true,
+      "failedChecks": [],
+      "repaired": false,
+      "seconds": 64.4
+    },
+    {
+      "file": "Prod223_4320_09562482_20260430.html",
+      "split": "test",
+      "scored": 11,
+      "correct": 11,
+      "wrongFields": [],
+      "validatorsPassed": true,
+      "failedChecks": [],
+      "repaired": false,
+      "seconds": 43
+    },
+    {
+      "file": "Prod223_4320_03265694_20260331.html",
+      "split": "test",
+      "scored": 10,
+      "correct": 10,
+      "wrongFields": [],
+      "validatorsPassed": false,
+      "failedChecks": [
+        "net-current-assets"
+      ],
+      "repaired": false,
+      "seconds": 44.6
+    },
+    {
+      "file": "Prod223_4320_13449269_20260630.html",
+      "split": "test",
+      "scored": 14,
+      "correct": 12,
+      "wrongFields": [
+        "netAssets",
+        "equity"
+      ],
+      "validatorsPassed": true,
+      "failedChecks": [
+        "net-assets"
+      ],
+      "repaired": false,
+      "seconds": 71
+    },
+    {
+      "file": "Prod223_4320_16054597_20260430.html",
+      "split": "test",
+      "scored": 10,
+      "correct": 10,
+      "wrongFields": [],
+      "validatorsPassed": true,
+      "failedChecks": [],
+      "repaired": false,
+      "seconds": 41.6
+    },
+    {
+      "file": "Prod223_4320_12328322_20251231.html",
+      "split": "test",
+      "scored": 11,
+      "correct": 11,
+      "wrongFields": [],
+      "validatorsPassed": true,
+      "failedChecks": [],
+      "repaired": false,
+      "seconds": 54.8
+    },
+    {
+      "file": "Prod223_4320_12448808_20260228.html",
+      "split": "test",
+      "scored": 12,
+      "correct": 12,
+      "wrongFields": [],
+      "validatorsPassed": true,
+      "failedChecks": [],
+      "repaired": false,
+      "seconds": 39.3
+    },
+    {
+      "file": "Prod223_4320_15523731_20260228.html",
+      "split": "test",
+      "scored": 10,
+      "correct": 10,
+      "wrongFields": [],
+      "validatorsPassed": true,
+      "failedChecks": [],
+      "repaired": false,
+      "seconds": 71.9
+    },
+    {
+      "file": "Prod223_4320_13678391_20251231.html",
+      "split": "test",
+      "scored": 12,
+      "correct": 12,
+      "wrongFields": [],
+      "validatorsPassed": false,
+      "failedChecks": [
+        "net-current-assets",
+        "net-assets"
+      ],
+      "repaired": false,
+      "seconds": 37.6
+    },
+    {
+      "file": "Prod223_4320_14530888_20251231.html",
+      "split": "test",
+      "scored": 14,
+      "correct": 14,
+      "wrongFields": [],
+      "validatorsPassed": true,
+      "failedChecks": [],
+      "repaired": false,
+      "seconds": 35.6
+    },
+    {
+      "file": "Prod223_4320_SC532379_20260331.html",
+      "split": "test",
+      "scored": 12,
+      "correct": 12,
+      "wrongFields": [],
+      "validatorsPassed": true,
+      "failedChecks": [],
+      "repaired": false,
+      "seconds": 39.2
+    },
+    {
+      "file": "Prod223_4320_SC481521_20260731.html",
+      "split": "test",
+      "scored": 13,
+      "correct": 13,
+      "wrongFields": [],
+      "validatorsPassed": true,
+      "failedChecks": [],
+      "repaired": false,
+      "seconds": 45.6
+    },
+    {
+      "file": "Prod223_4320_16182977_20260131.html",
+      "split": "test",
+      "scored": 10,
+      "correct": 6,
+      "wrongFields": [
+        "netCurrentAssets",
+        "totalAssetsLessCurrentLiabilities",
+        "netAssets",
+        "equity"
+      ],
+      "validatorsPassed": true,
+      "failedChecks": [],
+      "repaired": false,
+      "seconds": 44.8
+    },
+    {
+      "file": "Prod223_4320_14069913_20260430.html",
+      "split": "test",
+      "scored": 12,
+      "correct": 12,
+      "wrongFields": [],
+      "validatorsPassed": true,
+      "failedChecks": [],
+      "repaired": false,
+      "seconds": 35.4
+    },
+    {
+      "file": "Prod223_4320_11777349_20260131.html",
+      "split": "test",
+      "scored": 11,
+      "correct": 11,
+      "wrongFields": [],
+      "validatorsPassed": true,
+      "failedChecks": [],
+      "repaired": false,
+      "seconds": 41.7
+    },
+    {
+      "file": "Prod223_4320_06119328_20260331.html",
+      "split": "test",
+      "scored": 15,
+      "correct": 15,
+      "wrongFields": [],
+      "validatorsPassed": true,
+      "failedChecks": [],
+      "repaired": false,
+      "seconds": 68.1
+    },
+    {
+      "file": "Prod223_4320_08068323_20260531.html",
+      "split": "test",
+      "scored": 11,
+      "correct": 11,
+      "wrongFields": [],
+      "validatorsPassed": true,
+      "failedChecks": [],
+      "repaired": false,
+      "seconds": 59.4
+    },
+    {
+      "file": "Prod223_4320_16166572_20260131.html",
+      "split": "test",
+      "scored": 10,
+      "correct": 10,
+      "wrongFields": [],
+      "validatorsPassed": true,
+      "failedChecks": [],
+      "repaired": false,
+      "seconds": 35.2
+    },
+    {
+      "file": "Prod223_4320_11910467_20260131.html",
+      "split": "test",
+      "scored": 11,
+      "correct": 11,
+      "wrongFields": [],
+      "validatorsPassed": true,
+      "failedChecks": [],
+      "repaired": false,
+      "seconds": 55.9
+    },
+    {
+      "file": "Prod223_4320_13087164_20251231.html",
+      "split": "test",
+      "scored": 10,
+      "correct": 10,
+      "wrongFields": [],
+      "validatorsPassed": true,
+      "failedChecks": [],
+      "repaired": false,
+      "seconds": 33.3
+    },
+    {
+      "file": "Prod223_4320_09513128_20260331.html",
+      "split": "test",
+      "scored": 11,
+      "correct": 11,
+      "wrongFields": [],
+      "validatorsPassed": true,
+      "failedChecks": [],
+      "repaired": false,
+      "seconds": 37.8
+    }
+  ],
+  "tuned": [
+    {
+      "file": "Prod223_4320_10632518_20260228.html",
+      "split": "test",
+      "scored": 13,
+      "correct": 13,
+      "wrongFields": [],
+      "validatorsPassed": true,
+      "failedChecks": [],
+      "repaired": false,
+      "seconds": 66.7
+    },
+    {
+      "file": "Prod223_4320_SC209251_20260731.html",
+      "split": "test",
+      "scored": 11,
+      "correct": 11,
+      "wrongFields": [],
+      "validatorsPassed": true,
+      "failedChecks": [],
+      "repaired": false,
+      "seconds": 67.3
+    },
+    {
+      "file": "Prod223_4320_SC832978_20260131.html",
+      "split": "test",
+      "scored": 11,
+      "correct": 11,
+      "wrongFields": [],
+      "validatorsPassed": true,
+      "failedChecks": [],
+      "repaired": false,
+      "seconds": 36.2
+    },
+    {
+      "file": "Prod223_4320_NI731835_20260731.html",
+      "split": "test",
+      "scored": 10,
+      "correct": 10,
+      "wrongFields": [],
+      "validatorsPassed": true,
+      "failedChecks": [],
+      "repaired": false,
+      "seconds": 50.7
+    },
+    {
+      "file": "Prod223_4320_NI725068_20260131.html",
+      "split": "test",
+      "scored": 14,
+      "correct": 14,
+      "wrongFields": [],
+      "validatorsPassed": true,
+      "failedChecks": [],
+      "repaired": false,
+      "seconds": 38.9
+    },
+    {
+      "file": "Prod223_4320_06361663_20251231.html",
+      "split": "test",
+      "scored": 10,
+      "correct": 10,
+      "wrongFields": [],
+      "validatorsPassed": true,
+      "failedChecks": [],
+      "repaired": false,
+      "seconds": 36.8
+    },
+    {
+      "file": "Prod223_4320_15260413_20251130.html",
+      "split": "test",
+      "scored": 11,
+      "correct": 11,
+      "wrongFields": [],
+      "validatorsPassed": true,
+      "failedChecks": [],
+      "repaired": false,
+      "seconds": 38.8
+    },
+    {
+      "file": "Prod223_4320_15809227_20250630.html",
+      "split": "test",
+      "scored": 11,
+      "correct": 11,
+      "wrongFields": [],
+      "validatorsPassed": true,
+      "failedChecks": [],
+      "repaired": false,
+      "seconds": 38
+    },
+    {
+      "file": "Prod223_4320_07102927_20251231.html",
+      "split": "test",
+      "scored": 14,
+      "correct": 14,
+      "wrongFields": [],
+      "validatorsPassed": true,
+      "failedChecks": [],
+      "repaired": false,
+      "seconds": 47.7
+    },
+    {
+      "file": "Prod223_4320_13615438_20250930.html",
+      "split": "test",
+      "scored": 10,
+      "correct": 10,
+      "wrongFields": [],
+      "validatorsPassed": true,
+      "failedChecks": [],
+      "repaired": false,
+      "seconds": 59.9
+    },
+    {
+      "file": "Prod223_4320_04038129_20251231.html",
+      "split": "test",
+      "scored": 11,
+      "correct": 11,
+      "wrongFields": [],
+      "validatorsPassed": true,
+      "failedChecks": [],
+      "repaired": false,
+      "seconds": 41.6
+    },
+    {
+      "file": "Prod223_4320_16750650_20260930.html",
+      "split": "test",
+      "scored": 12,
+      "correct": 12,
+      "wrongFields": [],
+      "validatorsPassed": true,
+      "failedChecks": [],
+      "repaired": false,
+      "seconds": 39
+    },
+    {
+      "file": "Prod223_4320_10618851_20260228.html",
+      "split": "test",
+      "scored": 10,
+      "correct": 9,
+      "wrongFields": [
+        "currentAssets"
+      ],
+      "validatorsPassed": true,
+      "failedChecks": [
+        "net-assets",
+        "numbers-grounded"
+      ],
+      "repaired": true,
+      "seconds": 91.1
+    },
+    {
+      "file": "Prod223_4320_12483018_20260228.html",
+      "split": "test",
+      "scored": 10,
+      "correct": 10,
+      "wrongFields": [],
+      "validatorsPassed": true,
+      "failedChecks": [],
+      "repaired": false,
+      "seconds": 62.8
+    },
+    {
+      "file": "Prod223_4320_15322842_20251231.html",
+      "split": "test",
+      "scored": 11,
+      "correct": 11,
+      "wrongFields": [],
+      "validatorsPassed": true,
+      "failedChecks": [],
+      "repaired": false,
+      "seconds": 35.5
+    },
+    {
+      "file": "Prod223_4320_09535790_20260331.html",
+      "split": "test",
+      "scored": 10,
+      "correct": 10,
+      "wrongFields": [],
+      "validatorsPassed": false,
+      "failedChecks": [
+        "total-assets-less-current-liabilities",
+        "net-assets",
+        "numbers-grounded"
+      ],
+      "repaired": false,
+      "seconds": 97.7
+    },
+    {
+      "file": "Prod223_4320_12789224_20250531.html",
+      "split": "test",
+      "scored": 9,
+      "correct": 9,
+      "wrongFields": [],
+      "validatorsPassed": true,
+      "failedChecks": [],
+      "repaired": false,
+      "seconds": 59.3
+    },
+    {
+      "file": "Prod223_4320_10921552_20260831.html",
+      "split": "test",
+      "scored": 10,
+      "correct": 10,
+      "wrongFields": [],
+      "validatorsPassed": true,
+      "failedChecks": [],
+      "repaired": false,
+      "seconds": 40.5
+    },
+    {
+      "file": "Prod223_4320_13948592_20251231.html",
+      "split": "test",
+      "scored": 12,
+      "correct": 11,
+      "wrongFields": [
+        "currentAssets"
+      ],
+      "validatorsPassed": true,
+      "failedChecks": [],
+      "repaired": true,
+      "seconds": 88.1
+    },
+    {
+      "file": "Prod223_4320_10211180_20260331.html",
+      "split": "test",
+      "scored": 13,
+      "correct": 13,
+      "wrongFields": [],
+      "validatorsPassed": true,
+      "failedChecks": [],
+      "repaired": false,
+      "seconds": 66.6
+    },
+    {
+      "file": "Prod223_4320_09562482_20260430.html",
+      "split": "test",
+      "scored": 11,
+      "correct": 11,
+      "wrongFields": [],
+      "validatorsPassed": true,
+      "failedChecks": [],
+      "repaired": false,
+      "seconds": 45.1
+    },
+    {
+      "file": "Prod223_4320_03265694_20260331.html",
+      "split": "test",
+      "scored": 10,
+      "correct": 10,
+      "wrongFields": [],
+      "validatorsPassed": false,
+      "failedChecks": [
+        "net-current-assets"
+      ],
+      "repaired": false,
+      "seconds": 97.6
+    },
+    {
+      "file": "Prod223_4320_13449269_20260630.html",
+      "split": "test",
+      "scored": 14,
+      "correct": 14,
+      "wrongFields": [],
+      "validatorsPassed": true,
+      "failedChecks": [],
+      "repaired": false,
+      "seconds": 72.5
+    },
+    {
+      "file": "Prod223_4320_16054597_20260430.html",
+      "split": "test",
+      "scored": 10,
+      "correct": 10,
+      "wrongFields": [],
+      "validatorsPassed": true,
+      "failedChecks": [],
+      "repaired": false,
+      "seconds": 43.6
+    },
+    {
+      "file": "Prod223_4320_12328322_20251231.html",
+      "split": "test",
+      "scored": 11,
+      "correct": 11,
+      "wrongFields": [],
+      "validatorsPassed": true,
+      "failedChecks": [],
+      "repaired": false,
+      "seconds": 56.8
+    },
+    {
+      "file": "Prod223_4320_12448808_20260228.html",
+      "split": "test",
+      "scored": 12,
+      "correct": 12,
+      "wrongFields": [],
+      "validatorsPassed": true,
+      "failedChecks": [],
+      "repaired": false,
+      "seconds": 41.4
+    },
+    {
+      "file": "Prod223_4320_15523731_20260228.html",
+      "split": "test",
+      "scored": 10,
+      "correct": 10,
+      "wrongFields": [],
+      "validatorsPassed": true,
+      "failedChecks": [],
+      "repaired": false,
+      "seconds": 74.8
+    },
+    {
+      "file": "Prod223_4320_13678391_20251231.html",
+      "split": "test",
+      "scored": 12,
+      "correct": 12,
+      "wrongFields": [],
+      "validatorsPassed": false,
+      "failedChecks": [
+        "net-current-assets",
+        "net-assets"
+      ],
+      "repaired": false,
+      "seconds": 84.3
+    },
+    {
+      "file": "Prod223_4320_14530888_20251231.html",
+      "split": "test",
+      "scored": 14,
+      "correct": 14,
+      "wrongFields": [],
+      "validatorsPassed": true,
+      "failedChecks": [],
+      "repaired": false,
+      "seconds": 37.9
+    },
+    {
+      "file": "Prod223_4320_SC532379_20260331.html",
+      "split": "test",
+      "scored": 12,
+      "correct": 12,
+      "wrongFields": [],
+      "validatorsPassed": true,
+      "failedChecks": [],
+      "repaired": false,
+      "seconds": 41.1
+    },
+    {
+      "file": "Prod223_4320_SC481521_20260731.html",
+      "split": "test",
+      "scored": 13,
+      "correct": 13,
+      "wrongFields": [],
+      "validatorsPassed": true,
+      "failedChecks": [],
+      "repaired": false,
+      "seconds": 47.7
+    },
+    {
+      "file": "Prod223_4320_16182977_20260131.html",
+      "split": "test",
+      "scored": 10,
+      "correct": 6,
+      "wrongFields": [
+        "netCurrentAssets",
+        "totalAssetsLessCurrentLiabilities",
+        "netAssets",
+        "equity"
+      ],
+      "validatorsPassed": true,
+      "failedChecks": [],
+      "repaired": false,
+      "seconds": 46.8
+    },
+    {
+      "file": "Prod223_4320_14069913_20260430.html",
+      "split": "test",
+      "scored": 12,
+      "correct": 12,
+      "wrongFields": [],
+      "validatorsPassed": true,
+      "failedChecks": [],
+      "repaired": false,
+      "seconds": 37.7
+    },
+    {
+      "file": "Prod223_4320_11777349_20260131.html",
+      "split": "test",
+      "scored": 11,
+      "correct": 11,
+      "wrongFields": [],
+      "validatorsPassed": true,
+      "failedChecks": [],
+      "repaired": false,
+      "seconds": 43.6
+    },
+    {
+      "file": "Prod223_4320_06119328_20260331.html",
+      "split": "test",
+      "scored": 15,
+      "correct": 15,
+      "wrongFields": [],
+      "validatorsPassed": true,
+      "failedChecks": [],
+      "repaired": false,
+      "seconds": 70.1
+    },
+    {
+      "file": "Prod223_4320_08068323_20260531.html",
+      "split": "test",
+      "scored": 11,
+      "correct": 11,
+      "wrongFields": [],
+      "validatorsPassed": true,
+      "failedChecks": [],
+      "repaired": false,
+      "seconds": 62.6
+    },
+    {
+      "file": "Prod223_4320_16166572_20260131.html",
+      "split": "test",
+      "scored": 10,
+      "correct": 10,
+      "wrongFields": [],
+      "validatorsPassed": true,
+      "failedChecks": [],
+      "repaired": false,
+      "seconds": 37.7
+    },
+    {
+      "file": "Prod223_4320_11910467_20260131.html",
+      "split": "test",
+      "scored": 11,
+      "correct": 11,
+      "wrongFields": [],
+      "validatorsPassed": true,
+      "failedChecks": [],
+      "repaired": false,
+      "seconds": 57.9
+    },
+    {
+      "file": "Prod223_4320_13087164_20251231.html",
+      "split": "test",
+      "scored": 10,
+      "correct": 10,
+      "wrongFields": [],
+      "validatorsPassed": true,
+      "failedChecks": [],
+      "repaired": false,
+      "seconds": 35.5
+    },
+    {
+      "file": "Prod223_4320_09513128_20260331.html",
+      "split": "test",
+      "scored": 11,
+      "correct": 11,
+      "wrongFields": [],
+      "validatorsPassed": true,
+      "failedChecks": [],
+      "repaired": false,
+      "seconds": 39.8
+    }
+  ]
+}

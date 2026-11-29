@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>uk-filings-extractor results</title>
+<style>
+body{font-family:system-ui,sans-serif;max-width:900px;margin:2rem auto;padding:0 1rem;color:#1b1f24}
+table{border-collapse:collapse;width:100%}td,th{padding:.35rem .5rem;border-bottom:1px solid #e3e6ea;text-align:left;vertical-align:middle}
+.bar{height:.6rem;border-radius:3px;margin-bottom:.15rem}.base{background:#9aa5b1}.tuned{background:#2f7d5b}
+.kpi{display:flex;gap:1rem;margin:1rem 0}.kpi div{flex:1;background:#f4f6f8;border-radius:8px;padding:.8rem}
+.kpi b{display:block;font-size:1.6rem}
+</style></head><body>
+<h1>uk-filings-extractor</h1>
+<p>gemma4:31b (local) on 40 held-out Companies House filings. Generated 2026-11-28T21:53:11.654Z.</p>
+<div class="kpi">
+<div>Baseline field accuracy<b>98.5%</b></div>
+<div>Tuned field accuracy<b>98.7%</b></div>
+<div>Tuned validator pass rate<b>92.5%</b></div>
+</div>
+<table><thead><tr><th>Field</th><th>Baseline</th><th>Tuned v2</th></tr></thead><tbody>
+<tr><td>companyNumber</td><td><div class="bar base" style="width:100.0%"></div>100.0%</td><td><div class="bar tuned" style="width:100.0%"></div>100.0%</td></tr>
+<tr><td>companyName</td><td><div class="bar base" style="width:100.0%"></div>100.0%</td><td><div class="bar tuned" style="width:100.0%"></div>100.0%</td></tr>
+<tr><td>periodEnd</td><td><div class="bar base" style="width:100.0%"></div>100.0%</td><td><div class="bar tuned" style="width:100.0%"></div>100.0%</td></tr>
+<tr><td>averageEmployees</td><td><div class="bar base" style="width:100.0%"></div>100.0%</td><td><div class="bar tuned" style="width:100.0%"></div>100.0%</td></tr>
+<tr><td>fixedAssets</td><td><div class="bar base" style="width:100.0%"></div>100.0%</td><td><div class="bar tuned" style="width:100.0%"></div>100.0%</td></tr>
+<tr><td>currentAssets</td><td><div class="bar base" style="width:100.0%"></div>100.0%</td><td><div class="bar tuned" style="width:94.7%"></div>94.7%</td></tr>
+<tr><td>debtors</td><td><div class="bar base" style="width:100.0%"></div>100.0%</td><td><div class="bar tuned" style="width:100.0%"></div>100.0%</td></tr>
+<tr><td>cashAtBank</td><td><div class="bar base" style="width:100.0%"></div>100.0%</td><td><div class="bar tuned" style="width:100.0%"></div>100.0%</td></tr>
+<tr><td>creditorsWithinOneYear</td><td><div class="bar base" style="width:100.0%"></div>100.0%</td><td><div class="bar tuned" style="width:100.0%"></div>100.0%</td></tr>
+<tr><td>netCurrentAssets</td><td><div class="bar base" style="width:97.4%"></div>97.4%</td><td><div class="bar tuned" style="width:97.4%"></div>97.4%</td></tr>
+<tr><td>totalAssetsLessCurrentLiabilities</td><td><div class="bar base" style="width:97.3%"></div>97.3%</td><td><div class="bar tuned" style="width:97.3%"></div>97.3%</td></tr>
+<tr><td>creditorsAfterOneYear</td><td><div class="bar base" style="width:87.5%"></div>87.5%</td><td><div class="bar tuned" style="width:100.0%"></div>100.0%</td></tr>
+<tr><td>provisions</td><td><div class="bar base" style="width:100.0%"></div>100.0%</td><td><div class="bar tuned" style="width:100.0%"></div>100.0%</td></tr>
+<tr><td>netAssets</td><td><div class="bar base" style="width:94.6%"></div>94.6%</td><td><div class="bar tuned" style="width:97.3%"></div>97.3%</td></tr>
+<tr><td>equity</td><td><div class="bar base" style="width:93.9%"></div>93.9%</td><td><div class="bar tuned" style="width:97.0%"></div>97.0%</td></tr>
+<tr><td>directors</td><td><div class="bar base" style="width:100.0%"></div>100.0%</td><td><div class="bar tuned" style="width:100.0%"></div>100.0%</td></tr>
+</tbody></table>
+</body></html>

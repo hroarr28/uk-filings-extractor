@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env
+.env.*
+*.log
+*.pid
+.DS_Store
+
+# Everything under data/ is local runtime output except the pinned sample manifest.
+data/*
+!data/sample-manifest.json

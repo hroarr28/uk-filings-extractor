@@ -1,0 +1,3197 @@
+{
+  "note": "Aggregate scores only. Truth is the comparative column of the following year's iXBRL. Ids are sequential; the mapping is kept locally.",
+  "sample": {
+    "candidates": 64,
+    "scanned": 64,
+    "withTextLayer": 0,
+    "byYear": {
+      "2013": 1,
+      "2014": 4,
+      "2015": 3,
+      "2016": 6,
+      "2017": 12,
+      "2018": 6,
+      "2019": 5,
+      "2020": 4,
+      "2021": 9,
+      "2022": 1,
+      "2023": 4,
+      "2024": 5,
+      "2025": 4
+    },
+    "byAccountsType": {
+      "Accounts for a dormant company": 5,
+      "Accounts for a small company": 2,
+      "Full accounts": 1,
+      "Micro company accounts": 18,
+      "Total exemption full accounts": 23,
+      "Total exemption small company accounts": 12,
+      "Unaudited abridged accounts": 3
+    },
+    "meanPages": 6.3,
+    "meanPagesSent": 2.6,
+    "documents": [
+      {
+        "id": "s001",
+        "accountsType": "Accounts for a dormant company",
+        "year": 2021,
+        "pages": 4,
+        "hasTextLayer": false,
+        "sentPages": 2,
+        "roles": [
+          "cover",
+          "balanceSheet"
+        ],
+        "truthFields": 5,
+        "pdfSha256": "1f77183dca071595b208322374d3af2bbc441eb1fdf9d73810d591039dd44809",
+        "nextSha256": "2fdadb1d202fc796752819458491f42a9dfe9d6fc97363c248b49f3c711d6849"
+      },
+      {
+        "id": "s002",
+        "accountsType": "Total exemption full accounts",
+        "year": 2017,
+        "pages": 6,
+        "hasTextLayer": false,
+        "sentPages": 2,
+        "roles": [
+          "cover",
+          "balanceSheet"
+        ],
+        "truthFields": 11,
+        "pdfSha256": "bba062f76ad503c907f8f1df29cb7b8d200728608d6a4eed0d818e231525cb1a",
+        "nextSha256": "a7ddcb9921a46f85e1fa81100fd38a964828d5c88c672d6f59c1f0e1259b3d11"
+      },
+      {
+        "id": "s003",
+        "accountsType": "Micro company accounts",
+        "year": 2019,
+        "pages": 3,
+        "hasTextLayer": false,
+        "sentPages": 3,
+        "roles": [
+          "all",
+          "all",
+          "all"
+        ],
+        "truthFields": 10,
+        "pdfSha256": "4f82b225ca078a28bc72c1e680ba1897ce45944cc3241f114bfc358cd0be2146",
+        "nextSha256": "0bf79c1d493e62af422433b0979be2d64d5d09d6648c46e210f040f0b200a37e"
+      },
+      {
+        "id": "s004",
+        "accountsType": "Total exemption full accounts",
+        "year": 2024,
+        "pages": 7,
+        "hasTextLayer": false,
+        "sentPages": 3,
+        "roles": [
+          "cover",
+          "balanceSheet",
+          "employees"
+        ],
+        "truthFields": 7,
+        "pdfSha256": "f03ac26e3a543dcbfc7e02648795d6fd1061bb980a0b4e6db4fd0fcf50cc9c2d",
+        "nextSha256": "5c2e7b32649c77b93044c0c79e1f777d98e662eef23a8ea866da2f2c74f129ed"
+      },
+      {
+        "id": "s005",
+        "accountsType": "Total exemption small company accounts",
+        "year": 2014,
+        "pages": 4,
+        "hasTextLayer": false,
+        "sentPages": 1,
+        "roles": [
+          "balanceSheet"
+        ],
+        "truthFields": 6,
+        "pdfSha256": "4da506aa3c3633949eaa11d41bff78e898277c9b81cae01ccc77d1f2fb63022a",
+        "nextSha256": "af61edb2ad7805999a237b9844797f8cdc38189ae6e881d01d316fbe9a5f6f74"
+      },
+      {
+        "id": "s006",
+        "accountsType": "Total exemption full accounts",
+        "year": 2021,
+        "pages": 11,
+        "hasTextLayer": false,
+        "sentPages": 3,
+        "roles": [
+          "cover",
+          "profitAndLoss",
+          "balanceSheet"
+        ],
+        "truthFields": 10,
+        "pdfSha256": "ad1fc579c8aeba099b80c26bdb867abe7e02d9587bfcdce4cece279f07339079",
+        "nextSha256": "d69a4bb2983b681d2fb6fa0ed8eeb2b4c004ed6e89b353b0640bbae909fc2473"
+      },
+      {
+        "id": "s007",
+        "accountsType": "Total exemption full accounts",
+        "year": 2017,
+        "pages": 10,
+        "hasTextLayer": false,
+        "sentPages": 3,
+        "roles": [
+          "cover",
+          "balanceSheet",
+          "employees"
+        ],
+        "truthFields": 7,
+        "pdfSha256": "693f5a70f7e516fad39af27af4ed515b714b39233aa97375a41615a9d2d3f8d7",
+        "nextSha256": "92a9e7de51ba273bc52bf3fd2a169c47f8544ff23c60150f1f097d4667317741"
+      },
+      {
+        "id": "s008",
+        "accountsType": "Total exemption full accounts",
+        "year": 2021,
+        "pages": 14,
+        "hasTextLayer": false,
+        "sentPages": 4,
+        "roles": [
+          "cover",
+          "profitAndLoss",
+          "balanceSheet",
+          "employees"
+        ],
+        "truthFields": 13,
+        "pdfSha256": "90920a1375f5abd7c7241f6f3695f94396cb3e135605297a6967eb1b63643d3f",
+        "nextSha256": "899f86903985a34bfb412ffca43021d7bb59b4179bb37b16ffe4d354983a3ef8"
+      },
+      {
+        "id": "s009",
+        "accountsType": "Unaudited abridged accounts",
+        "year": 2025,
+        "pages": 9,
+        "hasTextLayer": false,
+        "sentPages": 3,
+        "roles": [
+          "cover",
+          "balanceSheet",
+          "employees"
+        ],
+        "truthFields": 11,
+        "pdfSha256": "1cc120e6df449689aaa11123dab3029211d3166aecc1e19726834396c09b095c",
+        "nextSha256": "a8b58a2df7e0c106e836068757778289681102a5a2cd715ddd1670bc75436ccf"
+      },
+      {
+        "id": "s010",
+        "accountsType": "Total exemption small company accounts",
+        "year": 2016,
+        "pages": 6,
+        "hasTextLayer": false,
+        "sentPages": 3,
+        "roles": [
+          "cover",
+          "balanceSheet",
+          "profitAndLoss"
+        ],
+        "truthFields": 11,
+        "pdfSha256": "560bd09a11bab32a91bb560c5a2fc1c3d1ec089dc3e17e32c6e48e530bf42b69",
+        "nextSha256": "492abc30ccf3dbf667fae25ce5fc34b207d2db6238381f9f439b86812d467c8a"
+      },
+      {
+        "id": "s011",
+        "accountsType": "Accounts for a dormant company",
+        "year": 2023,
+        "pages": 1,
+        "hasTextLayer": false,
+        "sentPages": 1,
+        "roles": [
+          "all"
+        ],
+        "truthFields": 5,
+        "pdfSha256": "3d4fe10a43efa771ae7838920e684b7c4d76bc8de09fb4e9d434a26fee901a39",
+        "nextSha256": "f662e34d3c5ec7fa56d409e604e7052ffa83996cf0a5bbf5368f14d061f164ee"
+      },
+      {
+        "id": "s012",
+        "accountsType": "Micro company accounts",
+        "year": 2020,
+        "pages": 3,
+        "hasTextLayer": false,
+        "sentPages": 3,
+        "roles": [
+          "all",
+          "all",
+          "all"
+        ],
+        "truthFields": 10,
+        "pdfSha256": "5f2b7c70f364dcbeba4aefa45806dbbdb55b035a6d104307508057b6dc000160",
+        "nextSha256": "0bcaf9a80298b4009b0584e73dcc2186138e12a43ad13539013418d3552704d2"
+      },
+      {
+        "id": "s013",
+        "accountsType": "Micro company accounts",
+        "year": 2017,
+        "pages": 5,
+        "hasTextLayer": false,
+        "sentPages": 2,
+        "roles": [
+          "cover",
+          "balanceSheet"
+        ],
+        "truthFields": 10,
+        "pdfSha256": "abc3c5c048ae20becd9cbb1a666546c72cdde3e9fe3f988b1cff5ba291d38eb5",
+        "nextSha256": "e4ac99898688f44e7bba8f1725967fba26f66d3290a25ec1162f7764e3544a86"
+      },
+      {
+        "id": "s014",
+        "accountsType": "Total exemption small company accounts",
+        "year": 2014,
+        "pages": 4,
+        "hasTextLayer": false,
+        "sentPages": 2,
+        "roles": [
+          "cover",
+          "balanceSheet"
+        ],
+        "truthFields": 9,
+        "pdfSha256": "dfa940582279c2d0dde8ea2338c56025df0ce1ce1ef4b53a6520e7258c46b60c",
+        "nextSha256": "96406a62fd47221a4fad89fdaf522da796b64c265155fdea1bbf2b462186dd39"
+      },
+      {
+        "id": "s015",
+        "accountsType": "Total exemption small company accounts",
+        "year": 2015,
+        "pages": 7,
+        "hasTextLayer": false,
+        "sentPages": 3,
+        "roles": [
+          "cover",
+          "balanceSheet",
+          "profitAndLoss"
+        ],
+        "truthFields": 10,
+        "pdfSha256": "c6a8198c2f363250f843b203c1daeb841606f151bed65a317096876f11b6ad43",
+        "nextSha256": "994ae5e23c29edad10eb0d997c956ed216483e24375ed830273b49db6e10213e"
+      },
+      {
+        "id": "s016",
+        "accountsType": "Micro company accounts",
+        "year": 2019,
+        "pages": 2,
+        "hasTextLayer": false,
+        "sentPages": 2,
+        "roles": [
+          "all",
+          "all"
+        ],
+        "truthFields": 10,
+        "pdfSha256": "b06c09ca77f145cef179995b662bcd9ec838a72eaf051789a3ae8780bafa225b",
+        "nextSha256": "e3274a5bab4488a2b93ea9dbc23b02415544be2078a9b6d3099a3ac855c1ce39"
+      },
+      {
+        "id": "s017",
+        "accountsType": "Micro company accounts",
+        "year": 2025,
+        "pages": 6,
+        "hasTextLayer": false,
+        "sentPages": 2,
+        "roles": [
+          "cover",
+          "balanceSheet"
+        ],
+        "truthFields": 9,
+        "pdfSha256": "c59d5945d274378c3aa34bc936afbea02b56a8fb12e23b6931c10e1e11b063d1",
+        "nextSha256": "b7153d4d947dc36f71603941478165043f631af061fe90687713bde760bfe18f"
+      },
+      {
+        "id": "s018",
+        "accountsType": "Total exemption full accounts",
+        "year": 2018,
+        "pages": 9,
+        "hasTextLayer": false,
+        "sentPages": 2,
+        "roles": [
+          "cover",
+          "balanceSheet"
+        ],
+        "truthFields": 11,
+        "pdfSha256": "30018c1215b85ee045a4351187044c3216557205beb4a68074f555d750742494",
+        "nextSha256": "f6f97747e9f98b00263e103da0a6035e8af467f4ccb3cccb227c2cb312033550"
+      },
+      {
+        "id": "s019",
+        "accountsType": "Total exemption small company accounts",
+        "year": 2014,
+        "pages": 6,
+        "hasTextLayer": false,
+        "sentPages": 2,
+        "roles": [
+          "cover",
+          "balanceSheet"
+        ],
+        "truthFields": 8,
+        "pdfSha256": "5d6db5dc0ab5f3333f4e984a90484e85927492a6e0f60a6be9516df4d0406d6a",
+        "nextSha256": "d462800a978d4908ee62621be8d2df833d6f3e4407a1c8f7a48d7594a6d35873"
+      },
+      {
+        "id": "s020",
+        "accountsType": "Total exemption full accounts",
+        "year": 2020,
+        "pages": 8,
+        "hasTextLayer": false,
+        "sentPages": 3,
+        "roles": [
+          "cover",
+          "balanceSheet",
+          "employees"
+        ],
+        "truthFields": 8,
+        "pdfSha256": "c83f673d917892d57b000a4cc5bba7f3bdc0f4e58461b4f7d18a011963c2ef7f",
+        "nextSha256": "d3a35385928ed92091f0b41424e5bb51b9e95ca2ff87a90c2cbdbe2accb33d5b"
+      },
+      {
+        "id": "s021",
+        "accountsType": "Total exemption full accounts",
+        "year": 2020,
+        "pages": 10,
+        "hasTextLayer": false,
+        "sentPages": 3,
+        "roles": [
+          "cover",
+          "balanceSheet",
+          "employees"
+        ],
+        "truthFields": 12,
+        "pdfSha256": "b9facea2c240654f45698188bc519f6dc7581bca164bd991e6403b0d3dfc12cf",
+        "nextSha256": "f8f5917f80630efb3c126a3a65fcd05eca534ece7f9ed7cb189a6b5959677b59"
+      },
+      {
+        "id": "s022",
+        "accountsType": "Total exemption full accounts",
+        "year": 2017,
+        "pages": 10,
+        "hasTextLayer": false,
+        "sentPages": 2,
+        "roles": [
+          "cover",
+          "balanceSheet"
+        ],
+        "truthFields": 13,
+        "pdfSha256": "5f076f295690180f8b1cfd6ae6a384f83226ec98b1a6d92e3f32d6ebb9d6f48f",
+        "nextSha256": "2f2fcecac0c3293f71447137d32d304389f804f8b980270f00e575d6ad8e50de"
+      },
+      {
+        "id": "s023",
+        "accountsType": "Micro company accounts",
+        "year": 2024,
+        "pages": 4,
+        "hasTextLayer": false,
+        "sentPages": 3,
+        "roles": [
+          "cover",
+          "profitAndLoss",
+          "balanceSheet"
+        ],
+        "truthFields": 10,
+        "pdfSha256": "9bd30907cb44759e1775414e180837c9f8025995466f6d93ed1b0ecde3ef8e86",
+        "nextSha256": "97013160d5e805337885b3dfe5fbd642d435696f2c45b737001fd6b33e8e5b39"
+      },
+      {
+        "id": "s024",
+        "accountsType": "Accounts for a dormant company",
+        "year": 2018,
+        "pages": 2,
+        "hasTextLayer": false,
+        "sentPages": 2,
+        "roles": [
+          "all",
+          "all"
+        ],
+        "truthFields": 5,
+        "pdfSha256": "11ca7f4c0a7fa2f6b6fd779cab9b277589a205343a1c9565b5f86e7a2a3b65f0",
+        "nextSha256": "da493d7f5cf965b554d611a4f0fef7707e2584fc46ad09f21bae80830a996476"
+      },
+      {
+        "id": "s025",
+        "accountsType": "Total exemption full accounts",
+        "year": 2023,
+        "pages": 7,
+        "hasTextLayer": false,
+        "sentPages": 3,
+        "roles": [
+          "cover",
+          "balanceSheet",
+          "employees"
+        ],
+        "truthFields": 10,
+        "pdfSha256": "3b3ad08936072c660627c97435caeaaf5ad5df5efe17e861d31735df7717662f",
+        "nextSha256": "43b5a322b7e416753ebb30f2e51cde6dea0dd2816274b0ab25aa371c2b1ac405"
+      },
+      {
+        "id": "s026",
+        "accountsType": "Accounts for a dormant company",
+        "year": 2019,
+        "pages": 2,
+        "hasTextLayer": false,
+        "sentPages": 2,
+        "roles": [
+          "all",
+          "all"
+        ],
+        "truthFields": 6,
+        "pdfSha256": "194017e17c305fed3e1dcab58b5e2178745c8d5c747dc80d6a4c85c1261a5023",
+        "nextSha256": "5c074a1a5446534c4c043c03b64cf7192f9eacf0dc00b57893044e50858dd0e9"
+      },
+      {
+        "id": "s027",
+        "accountsType": "Micro company accounts",
+        "year": 2023,
+        "pages": 9,
+        "hasTextLayer": false,
+        "sentPages": 2,
+        "roles": [
+          "cover",
+          "balanceSheet"
+        ],
+        "truthFields": 9,
+        "pdfSha256": "98bd3ebcabd2e3c7cfc241d676b2b6f9661400c82bb0afdc1a5b7a5b9086f789",
+        "nextSha256": "411a6900dc5a01dba458a186d0f7ee9524615b7b3fdcbb20fbf6c4f433eaae98"
+      },
+      {
+        "id": "s028",
+        "accountsType": "Micro company accounts",
+        "year": 2021,
+        "pages": 3,
+        "hasTextLayer": false,
+        "sentPages": 3,
+        "roles": [
+          "all",
+          "all",
+          "all"
+        ],
+        "truthFields": 13,
+        "pdfSha256": "98d73de162596a3f9b07b7979acf48c58bdfe99dd40743796cef01d2da13c0e5",
+        "nextSha256": "ef27ab91a7ba752289590a157d79ebed5b1723081c2cecfe10d4b78b56e07f8f"
+      },
+      {
+        "id": "s029",
+        "accountsType": "Micro company accounts",
+        "year": 2018,
+        "pages": 4,
+        "hasTextLayer": false,
+        "sentPages": 2,
+        "roles": [
+          "cover",
+          "balanceSheet"
+        ],
+        "truthFields": 11,
+        "pdfSha256": "33a1959cc347b1875b3e0ba91aa38b94ecd138028929f4eb5e0e75c88d77f1e1",
+        "nextSha256": "e5f695b38590c3cf2cfc5682bcc02965dc3d54a9915b206c76b104ac46b1f926"
+      },
+      {
+        "id": "s030",
+        "accountsType": "Total exemption small company accounts",
+        "year": 2015,
+        "pages": 3,
+        "hasTextLayer": false,
+        "sentPages": 3,
+        "roles": [
+          "all",
+          "all",
+          "all"
+        ],
+        "truthFields": 8,
+        "pdfSha256": "ece9710dc8a17b8a1609b792404b83e65bd592f03765b6e42040c1b07a329d7d",
+        "nextSha256": "1e79f347772aac192b8bfc20797a3805f6dee72323b9278cab384e5578fb11f4"
+      },
+      {
+        "id": "s031",
+        "accountsType": "Unaudited abridged accounts",
+        "year": 2017,
+        "pages": 10,
+        "hasTextLayer": false,
+        "sentPages": 3,
+        "roles": [
+          "cover",
+          "balanceSheet",
+          "employees"
+        ],
+        "truthFields": 9,
+        "pdfSha256": "89d6b9d46215f97e41ee6b3f9f5209cebe655d942ce600a3a59c01e23fe04544",
+        "nextSha256": "80ad90d626c9c334397baaea1e3bb4a9005469093ca18b3a68e78c79fff3a3c2"
+      },
+      {
+        "id": "s032",
+        "accountsType": "Total exemption full accounts",
+        "year": 2016,
+        "pages": 11,
+        "hasTextLayer": false,
+        "sentPages": 2,
+        "roles": [
+          "cover",
+          "balanceSheet"
+        ],
+        "truthFields": 13,
+        "pdfSha256": "c099d04657c07fc34882f9ccf0eba35d91ee5edc0a5d0ff2093717fcbe9dd94d",
+        "nextSha256": "4775087e85c829dccc2f5f56404b0efb9ab0dcfca6a7a53cd03cf4423d07e2f0"
+      },
+      {
+        "id": "s033",
+        "accountsType": "Total exemption full accounts",
+        "year": 2019,
+        "pages": 8,
+        "hasTextLayer": false,
+        "sentPages": 4,
+        "roles": [
+          "cover",
+          "balanceSheet",
+          "profitAndLoss",
+          "employees"
+        ],
+        "truthFields": 11,
+        "pdfSha256": "1664950597c27a49fe0daa1585a527d51092e0f20986451b9dea73fab3574391",
+        "nextSha256": "95587b3901f620fd6107135cf02fed25fd6663fd1e8061d7b03eb958e450d1d2"
+      },
+      {
+        "id": "s034",
+        "accountsType": "Total exemption full accounts",
+        "year": 2017,
+        "pages": 8,
+        "hasTextLayer": false,
+        "sentPages": 3,
+        "roles": [
+          "cover",
+          "balanceSheet",
+          "employees"
+        ],
+        "truthFields": 11,
+        "pdfSha256": "dc79ca521504508df06c7474b1376658067c28fd784830a46f06414534d9b646",
+        "nextSha256": "a1f1137c1f29f89d606b3cd301f942707b60f92edaa5a24e34878375d6b77cbe"
+      },
+      {
+        "id": "s035",
+        "accountsType": "Total exemption full accounts",
+        "year": 2016,
+        "pages": 7,
+        "hasTextLayer": false,
+        "sentPages": 3,
+        "roles": [
+          "cover",
+          "balanceSheet",
+          "profitAndLoss"
+        ],
+        "truthFields": 9,
+        "pdfSha256": "ef29778f9c91703388424d9487f9a1b2998877bb0553805d3f7f74b8ee083ae9",
+        "nextSha256": "dd81d9746bd92a58911528998cdcf6c03e12e1947d59f023c77f55de6d7130f2"
+      },
+      {
+        "id": "s036",
+        "accountsType": "Unaudited abridged accounts",
+        "year": 2021,
+        "pages": 7,
+        "hasTextLayer": false,
+        "sentPages": 3,
+        "roles": [
+          "cover",
+          "balanceSheet",
+          "employees"
+        ],
+        "truthFields": 13,
+        "pdfSha256": "92f2a0b4e5328e8fb73be3eba3b3f7b66a4eedd1f4daa60ec8f1c03688c3ec2c",
+        "nextSha256": "b40b5105be9879a5d8fe94409556667b09fe5470bbd4387f351f24732dc73b64"
+      },
+      {
+        "id": "s037",
+        "accountsType": "Accounts for a small company",
+        "year": 2019,
+        "pages": 10,
+        "hasTextLayer": false,
+        "sentPages": 3,
+        "roles": [
+          "cover",
+          "balanceSheet",
+          "employees"
+        ],
+        "truthFields": 14,
+        "pdfSha256": "db58298e0f129f489cc855912ade9b99a6888395a5d2dac7695ecc95a20f379c",
+        "nextSha256": "493616747635ca346476413c8fc3d2997b0726d922d0cbab1bf0e91cb35cfe92"
+      },
+      {
+        "id": "s038",
+        "accountsType": "Micro company accounts",
+        "year": 2017,
+        "pages": 2,
+        "hasTextLayer": false,
+        "sentPages": 2,
+        "roles": [
+          "all",
+          "all"
+        ],
+        "truthFields": 9,
+        "pdfSha256": "9af5fe5e0be32a6cf1e8800de4cf5e25e83cec51251c9bd79930f2d330485f05",
+        "nextSha256": "2137a1318f2cbf973b1336c8716b0ca0c6e1862e8f32c9efdbbc15cc6c88daff"
+      },
+      {
+        "id": "s039",
+        "accountsType": "Total exemption small company accounts",
+        "year": 2016,
+        "pages": 5,
+        "hasTextLayer": false,
+        "sentPages": 2,
+        "roles": [
+          "cover",
+          "balanceSheet"
+        ],
+        "truthFields": 11,
+        "pdfSha256": "af14c8c5b227fa9252cfd4fc41f4243e26e847e507b243cca68fd47391aadbc3",
+        "nextSha256": "eba02817a98999c88eade54af1022d2ea2de3fac5a497793fe1f4c312eb9ef24"
+      },
+      {
+        "id": "s040",
+        "accountsType": "Total exemption full accounts",
+        "year": 2017,
+        "pages": 7,
+        "hasTextLayer": false,
+        "sentPages": 3,
+        "roles": [
+          "cover",
+          "balanceSheet",
+          "employees"
+        ],
+        "truthFields": 11,
+        "pdfSha256": "2410695b01e9ab34363fe696cf4eb6f7b0590f3c478752619abf4b8c6c4a104e",
+        "nextSha256": "50298e7fad4ba1b871e39ae03ff33b913914169f89003f033dc106412e5791e2"
+      },
+      {
+        "id": "s041",
+        "accountsType": "Total exemption small company accounts",
+        "year": 2016,
+        "pages": 3,
+        "hasTextLayer": false,
+        "sentPages": 3,
+        "roles": [
+          "all",
+          "all",
+          "all"
+        ],
+        "truthFields": 8,
+        "pdfSha256": "a2a3178642a8d1be12ce272730678ff2b2d3e5d09a13e4f26dde6eb03c18665b",
+        "nextSha256": "93fb7844d594b217d9a0c7ee654da52346481b857e5a274e4d2959257059880a"
+      },
+      {
+        "id": "s042",
+        "accountsType": "Full accounts",
+        "year": 2017,
+        "pages": 11,
+        "hasTextLayer": false,
+        "sentPages": 3,
+        "roles": [
+          "cover",
+          "profitAndLoss",
+          "balanceSheet"
+        ],
+        "truthFields": 12,
+        "pdfSha256": "8aca5bc6227636508baa95b29975dcb7e91c651316a0ee5673c2be95236c0b02",
+        "nextSha256": "7702ad5edf3b3e149cba5d8b2b021af3b7df350711d7a0e6a28a9e81804246d2"
+      },
+      {
+        "id": "s043",
+        "accountsType": "Accounts for a small company",
+        "year": 2021,
+        "pages": 13,
+        "hasTextLayer": false,
+        "sentPages": 3,
+        "roles": [
+          "cover",
+          "profitAndLoss",
+          "balanceSheet"
+        ],
+        "truthFields": 13,
+        "pdfSha256": "527a99701343b812bfdcb75397b9351cc8e8665ffad916f0c5ad1e3bf3005f4a",
+        "nextSha256": "2a0ac1a90284aa7222465b1b5f10c0853373aabcee356ecebeafc7e779f491f9"
+      },
+      {
+        "id": "s044",
+        "accountsType": "Micro company accounts",
+        "year": 2024,
+        "pages": 7,
+        "hasTextLayer": false,
+        "sentPages": 4,
+        "roles": [
+          "cover",
+          "balanceSheet",
+          "profitAndLoss",
+          "employees"
+        ],
+        "truthFields": 9,
+        "pdfSha256": "ff657b7b30c7644657f1b1640403774a974daebae3f7e1a6963a571e9a9e2e19",
+        "nextSha256": "46623b4b1f56e626ad64249e0bf0c10bbe72e4361fc24fbeb89242a02d7ee791"
+      },
+      {
+        "id": "s045",
+        "accountsType": "Total exemption small company accounts",
+        "year": 2015,
+        "pages": 5,
+        "hasTextLayer": false,
+        "sentPages": 2,
+        "roles": [
+          "cover",
+          "balanceSheet"
+        ],
+        "truthFields": 8,
+        "pdfSha256": "5cfd60623ce5f588d2e700e2db8b5249a3face4b176bff56aa854365eb163c4b",
+        "nextSha256": "b5da89ef41cd20c86dbf1913e46f49df808cd42e603cb4ec847e5b07272f58fd"
+      },
+      {
+        "id": "s046",
+        "accountsType": "Micro company accounts",
+        "year": 2022,
+        "pages": 3,
+        "hasTextLayer": false,
+        "sentPages": 3,
+        "roles": [
+          "all",
+          "all",
+          "all"
+        ],
+        "truthFields": 8,
+        "pdfSha256": "47674298bc56a18cd7e78f3019e020988ca84189e4fa6a908d1d3e1653c50d2b",
+        "nextSha256": "f9c5f177d5412d9595eb3c4625a9053e8e88530a8dc0658109b82b97208b58b9"
+      },
+      {
+        "id": "s047",
+        "accountsType": "Total exemption full accounts",
+        "year": 2021,
+        "pages": 9,
+        "hasTextLayer": false,
+        "sentPages": 4,
+        "roles": [
+          "cover",
+          "balanceSheet",
+          "profitAndLoss",
+          "employees"
+        ],
+        "truthFields": 10,
+        "pdfSha256": "398f2e151120404fbf39c19a0286ec80f58534a2a9842a20c13ac7184ac00adb",
+        "nextSha256": "677cdb5192a0c7a809a8732eed10cca384764d6319d4f8772bbadf21085dfaf7"
+      },
+      {
+        "id": "s048",
+        "accountsType": "Total exemption small company accounts",
+        "year": 2016,
+        "pages": 8,
+        "hasTextLayer": false,
+        "sentPages": 3,
+        "roles": [
+          "cover",
+          "balanceSheet",
+          "profitAndLoss"
+        ],
+        "truthFields": 11,
+        "pdfSha256": "08975787da83e396449981b83949108111ba44c5f17fbdb546b4115ef626bfd6",
+        "nextSha256": "ea5fa4fbbc1163d9388afa94a7385bd5c610803d125246c16007200460b905cb"
+      },
+      {
+        "id": "s049",
+        "accountsType": "Total exemption full accounts",
+        "year": 2024,
+        "pages": 9,
+        "hasTextLayer": false,
+        "sentPages": 3,
+        "roles": [
+          "cover",
+          "balanceSheet",
+          "employees"
+        ],
+        "truthFields": 11,
+        "pdfSha256": "84396059d6c981a04cae8a331fd5f6e0b33d2dc9cda0e8e67bc27670173bd04a",
+        "nextSha256": "57a3ec8fdea08462e63ce617109f681b946f2fe4d51066da1acacfd88dcc7d3d"
+      },
+      {
+        "id": "s050",
+        "accountsType": "Total exemption full accounts",
+        "year": 2021,
+        "pages": 11,
+        "hasTextLayer": false,
+        "sentPages": 3,
+        "roles": [
+          "cover",
+          "balanceSheet",
+          "employees"
+        ],
+        "truthFields": 14,
+        "pdfSha256": "5781b059f7b8c043a9ddd02488849a5fce4b59861648699d70a3ee37840e8d2b",
+        "nextSha256": "5c721d6ff0d417723b1a554938d50abbdfb7642967bb931a50351ea0bd5fe683"
+      },
+      {
+        "id": "s051",
+        "accountsType": "Total exemption full accounts",
+        "year": 2024,
+        "pages": 10,
+        "hasTextLayer": false,
+        "sentPages": 3,
+        "roles": [
+          "cover",
+          "balanceSheet",
+          "employees"
+        ],
+        "truthFields": 7,
+        "pdfSha256": "47dde2520408511b59043f0cc1a3b4741653a1deabd2e50d35817d518ac35b6f",
+        "nextSha256": "f10fbd058ba6298cf5ec3f744f266e5ab42b3a406c1b2d86cfc1bbe7437ed67f"
+      },
+      {
+        "id": "s052",
+        "accountsType": "Total exemption full accounts",
+        "year": 2021,
+        "pages": 6,
+        "hasTextLayer": false,
+        "sentPages": 3,
+        "roles": [
+          "cover",
+          "balanceSheet",
+          "employees"
+        ],
+        "truthFields": 10,
+        "pdfSha256": "4d506e93171b05d5ff905ecde9ca0cb53a178a3c4261dec535decfbc77bed389",
+        "nextSha256": "f01a795ab22709c4895da44dc909695ff77c572bce7f18436367cd63fd6a2daf"
+      },
+      {
+        "id": "s053",
+        "accountsType": "Total exemption small company accounts",
+        "year": 2013,
+        "pages": 6,
+        "hasTextLayer": false,
+        "sentPages": 3,
+        "roles": [
+          "cover",
+          "balanceSheet",
+          "profitAndLoss"
+        ],
+        "truthFields": 9,
+        "pdfSha256": "2c3fb1e177b79e0e6e4fd8667bdfd6eacde2ac5d6b3a6d3aa3fe4e0ca00c9dc6",
+        "nextSha256": "a0199be09834ead1d3d3684c18e018a3653dc168f04a3e5a850a8ffeb941b553"
+      },
+      {
+        "id": "s054",
+        "accountsType": "Total exemption full accounts",
+        "year": 2025,
+        "pages": 4,
+        "hasTextLayer": false,
+        "sentPages": 2,
+        "roles": [
+          "cover",
+          "balanceSheet"
+        ],
+        "truthFields": 10,
+        "pdfSha256": "ea23e0fda3cd7b319a651c44ab5c759af6024fea2cd85406d1e535797632db3b",
+        "nextSha256": "51ebbfd8c45ebe4b97d45d917acd0d801effea8e5121bfec88a1d42d53554c77"
+      },
+      {
+        "id": "s055",
+        "accountsType": "Micro company accounts",
+        "year": 2017,
+        "pages": 4,
+        "hasTextLayer": false,
+        "sentPages": 2,
+        "roles": [
+          "cover",
+          "balanceSheet"
+        ],
+        "truthFields": 9,
+        "pdfSha256": "54eaaa8bd1fd0687bd957c8993050ef3e4c99005d675fd27a8220f064475b2e4",
+        "nextSha256": "b1f7b089bcb0d542f075cbedab2fbb495161321bf7e50f8310998a9fc52d8ece"
+      },
+      {
+        "id": "s056",
+        "accountsType": "Accounts for a dormant company",
+        "year": 2020,
+        "pages": 3,
+        "hasTextLayer": false,
+        "sentPages": 3,
+        "roles": [
+          "all",
+          "all",
+          "all"
+        ],
+        "truthFields": 6,
+        "pdfSha256": "3c1307283e42bfc4bde35509079e5fa3e1b1f3d8a923aa3979fd9820fa21dfbf",
+        "nextSha256": "d4f0a9405cbdf3aab98e6c18e04b3f04371f2b698a057ededa8299a57b8bdce8"
+      },
+      {
+        "id": "s057",
+        "accountsType": "Micro company accounts",
+        "year": 2018,
+        "pages": 2,
+        "hasTextLayer": false,
+        "sentPages": 2,
+        "roles": [
+          "all",
+          "all"
+        ],
+        "truthFields": 7,
+        "pdfSha256": "a6d8913f57564b0248c5e03c959f6d700b5f8f018c1a90bc3e5661aa3cdb53c7",
+        "nextSha256": "06c018e8cb3fdbee3af03e063d36d2e6bc027aeed919dee329b659226d95c8c6"
+      },
+      {
+        "id": "s058",
+        "accountsType": "Micro company accounts",
+        "year": 2017,
+        "pages": 6,
+        "hasTextLayer": false,
+        "sentPages": 2,
+        "roles": [
+          "cover",
+          "balanceSheet"
+        ],
+        "truthFields": 10,
+        "pdfSha256": "86b32501afe67938a5b0a25b030bf148c53a3ae0ca0c081bcdcae673d5791aef",
+        "nextSha256": "3eef86b2494b3caacbaaae6e5ee1401bf0edc93f99a327aabba74ece9c444e58"
+      },
+      {
+        "id": "s059",
+        "accountsType": "Micro company accounts",
+        "year": 2018,
+        "pages": 4,
+        "hasTextLayer": false,
+        "sentPages": 2,
+        "roles": [
+          "cover",
+          "balanceSheet"
+        ],
+        "truthFields": 9,
+        "pdfSha256": "6d8d618eea9c785aabc3a7864ffc4ab89f7b43250cfe765743bce333ee97bb73",
+        "nextSha256": "c4247669559687d436dd878c8c3e8b7026994b722ca08854afaf4a3a037bd586"
+      },
+      {
+        "id": "s060",
+        "accountsType": "Total exemption full accounts",
+        "year": 2017,
+        "pages": 7,
+        "hasTextLayer": false,
+        "sentPages": 3,
+        "roles": [
+          "cover",
+          "balanceSheet",
+          "employees"
+        ],
+        "truthFields": 10,
+        "pdfSha256": "f530f866a3fe97400127e119a346694282de3e9c59d5370662beec38af807bd9",
+        "nextSha256": "68ce840d45b6753c3624969e43389f6847e546b07cc87b1860c14099ff9e86f8"
+      },
+      {
+        "id": "s061",
+        "accountsType": "Micro company accounts",
+        "year": 2023,
+        "pages": 3,
+        "hasTextLayer": false,
+        "sentPages": 3,
+        "roles": [
+          "all",
+          "all",
+          "all"
+        ],
+        "truthFields": 11,
+        "pdfSha256": "92dc384f2c334e89b180680654e4c164863358714fc47bcf85bd3f10d8c74bfd",
+        "nextSha256": "fd4f3f1a4a5e03f91e4122f11faa1c401cf87d435ea4f0b194af077a3f0877a2"
+      },
+      {
+        "id": "s062",
+        "accountsType": "Total exemption small company accounts",
+        "year": 2014,
+        "pages": 4,
+        "hasTextLayer": false,
+        "sentPages": 2,
+        "roles": [
+          "cover",
+          "balanceSheet"
+        ],
+        "truthFields": 9,
+        "pdfSha256": "2971300f01b0b1c1998e90c528b6c8b756c2024c1fc9335f41790420eab35c81",
+        "nextSha256": "c455a751d81165955de2419badf08080a03596d9aa09dbda07d4326d06480301"
+      },
+      {
+        "id": "s063",
+        "accountsType": "Micro company accounts",
+        "year": 2025,
+        "pages": 2,
+        "hasTextLayer": false,
+        "sentPages": 2,
+        "roles": [
+          "all",
+          "all"
+        ],
+        "truthFields": 10,
+        "pdfSha256": "c8fd706f19f54f0c79c5f364a6ce240e6ecceceac457290395174279f121ff90",
+        "nextSha256": "85dbe86b578587305afad62b88524e91700fe445eb4a5b2efc6de7a33fdc576e"
+      },
+      {
+        "id": "s064",
+        "accountsType": "Total exemption full accounts",
+        "year": 2018,
+        "pages": 10,
+        "hasTextLayer": false,
+        "sentPages": 3,
+        "roles": [
+          "cover",
+          "balanceSheet",
+          "employees"
+        ],
+        "truthFields": 11,
+        "pdfSha256": "3b4d463ac049b02acf3cf5b0174366ffd863f1e6879cb38510e30c6d98c7a216",
+        "nextSha256": "60100226c8a31842fa26a95a699f016b03f60f2dabe5136f4ee28ebc1b16ec4c"
+      }
+    ]
+  },
+  "truthContamination": {
+    "truthFields": 621,
+    "unreachableFields": 32,
+    "primaryTruthFields": 529,
+    "primaryUnreachable": 27,
+    "docsWithUnreachable": 12,
+    "docsMostlyUnreachable": 1,
+    "unreachableByField": {
+      "profitLoss": 1,
+      "averageEmployees": 5,
+      "currentAssets": 6,
+      "debtors": 5,
+      "cashAtBank": 2,
+      "creditorsWithinOneYear": 4,
+      "netCurrentAssets": 3,
+      "totalAssetsLessCurrentLiabilities": 3,
+      "netAssets": 2,
+      "equity": 1
+    },
+    "agreedWrongFields": 30
+  },
+  "agreedWrongByField": {
+    "currentAssets": 6,
+    "creditorsWithinOneYear": 4,
+    "netCurrentAssets": 4,
+    "totalAssetsLessCurrentLiabilities": 4,
+    "debtors": 2,
+    "netAssets": 3,
+    "provisions": 2,
+    "creditorsAfterOneYear": 1,
+    "fixedAssets": 1,
+    "equity": 2,
+    "averageEmployees": 1
+  },
+  "singleVsMultiFirst12": [
+    {
+      "label": "vision-120dpi-single",
+      "docs": 12,
+      "primary": "84/88",
+      "primaryPct": 95.5,
+      "all": "94/106",
+      "allPct": 88.7,
+      "docsAllPrimary": 9,
+      "docsAll": 3,
+      "validatorPass": 9,
+      "meanSeconds": 60.3,
+      "adjusted": {
+        "primaryScored": 87,
+        "primaryCorrect": 84,
+        "primaryAccuracyPct": 96.6,
+        "allScored": 104,
+        "allCorrect": 94,
+        "allAccuracyPct": 90.4,
+        "docsAllPrimaryCorrect": 9,
+        "docsAllCorrect": 4
+      }
+    },
+    {
+      "label": "vision-200dpi-single",
+      "docs": 12,
+      "primary": "85/88",
+      "primaryPct": 96.6,
+      "all": "95/106",
+      "allPct": 89.6,
+      "docsAllPrimary": 10,
+      "docsAll": 3,
+      "validatorPass": 9,
+      "meanSeconds": 58.4,
+      "adjusted": {
+        "primaryScored": 87,
+        "primaryCorrect": 85,
+        "primaryAccuracyPct": 97.7,
+        "allScored": 104,
+        "allCorrect": 95,
+        "allAccuracyPct": 91.3,
+        "docsAllPrimaryCorrect": 10,
+        "docsAllCorrect": 4
+      }
+    },
+    {
+      "label": "ocr-single",
+      "docs": 12,
+      "primary": "86/88",
+      "primaryPct": 97.7,
+      "all": "96/106",
+      "allPct": 90.6,
+      "docsAllPrimary": 10,
+      "docsAll": 3,
+      "validatorPass": 9,
+      "meanSeconds": 57.6,
+      "adjusted": {
+        "primaryScored": 87,
+        "primaryCorrect": 86,
+        "primaryAccuracyPct": 98.9,
+        "allScored": 104,
+        "allCorrect": 96,
+        "allAccuracyPct": 92.3,
+        "docsAllPrimaryCorrect": 11,
+        "docsAllCorrect": 5
+      }
+    },
+    {
+      "label": "vision-multi",
+      "docs": 12,
+      "primary": "86/88",
+      "primaryPct": 97.7,
+      "all": "101/106",
+      "allPct": 95.3,
+      "docsAllPrimary": 10,
+      "docsAll": 7,
+      "validatorPass": 12,
+      "meanSeconds": 61.5,
+      "adjusted": {
+        "primaryScored": 87,
+        "primaryCorrect": 86,
+        "primaryAccuracyPct": 98.9,
+        "allScored": 104,
+        "allCorrect": 101,
+        "allAccuracyPct": 97.1,
+        "docsAllPrimaryCorrect": 11,
+        "docsAllCorrect": 9
+      }
+    },
+    {
+      "label": "ocr-multi",
+      "docs": 12,
+      "primary": "85/88",
+      "primaryPct": 96.6,
+      "all": "101/106",
+      "allPct": 95.3,
+      "docsAllPrimary": 9,
+      "docsAll": 7,
+      "validatorPass": 12,
+      "meanSeconds": 58,
+      "adjusted": {
+        "primaryScored": 87,
+        "primaryCorrect": 85,
+        "primaryAccuracyPct": 97.7,
+        "allScored": 104,
+        "allCorrect": 101,
+        "allAccuracyPct": 97.1,
+        "docsAllPrimaryCorrect": 10,
+        "docsAllCorrect": 9
+      }
+    }
+  ],
+  "conditions": [
+    {
+      "label": "gemma4-31b-vision-multi",
+      "model": "gemma4:31b",
+      "mode": "vision",
+      "pages": "multi",
+      "docs": 64,
+      "meanPagesSent": 2.6,
+      "primaryScored": 529,
+      "primaryCorrect": 477,
+      "primaryAccuracy": 0.9017,
+      "allScored": 621,
+      "allCorrect": 556,
+      "allAccuracy": 0.8953,
+      "docsAllPrimaryCorrect": 43,
+      "docsAllCorrect": 35,
+      "validatorPass": 63,
+      "parseFailures": 0,
+      "meanSecondsPerDoc": 62.2,
+      "totalSeconds": 3979,
+      "fieldAccuracy": {
+        "companyNumber": {
+          "scored": 60,
+          "correct": 58
+        },
+        "periodEnd": {
+          "scored": 64,
+          "correct": 64
+        },
+        "cashAtBank": {
+          "scored": 43,
+          "correct": 39
+        },
+        "netAssets": {
+          "scored": 51,
+          "correct": 48
+        },
+        "equity": {
+          "scored": 59,
+          "correct": 57
+        },
+        "profitLoss": {
+          "scored": 2,
+          "correct": 0
+        },
+        "currentAssets": {
+          "scored": 58,
+          "correct": 48
+        },
+        "debtors": {
+          "scored": 33,
+          "correct": 26
+        },
+        "creditorsWithinOneYear": {
+          "scored": 48,
+          "correct": 43
+        },
+        "netCurrentAssets": {
+          "scored": 58,
+          "correct": 52
+        },
+        "totalAssetsLessCurrentLiabilities": {
+          "scored": 53,
+          "correct": 48
+        },
+        "averageEmployees": {
+          "scored": 32,
+          "correct": 21
+        },
+        "fixedAssets": {
+          "scored": 30,
+          "correct": 28
+        },
+        "creditorsAfterOneYear": {
+          "scored": 9,
+          "correct": 7
+        },
+        "provisions": {
+          "scored": 20,
+          "correct": 16
+        },
+        "turnover": {
+          "scored": 1,
+          "correct": 1
+        }
+      },
+      "failureCategories": {
+        "truth-not-in-document": 32,
+        "model-wrong-not-printed": 1,
+        "model-omitted": 17,
+        "model-misread": 13,
+        "page-selection-miss": 2
+      },
+      "adjusted": {
+        "primaryScored": 502,
+        "primaryCorrect": 477,
+        "primaryAccuracyPct": 95,
+        "allScored": 589,
+        "allCorrect": 556,
+        "allAccuracyPct": 94.4,
+        "docsAllPrimaryCorrect": 48,
+        "docsAllCorrect": 43
+      },
+      "adjustedStrict": {
+        "primaryScored": 492,
+        "primaryCorrect": 477,
+        "primaryAccuracyPct": 97,
+        "allScored": 579,
+        "allCorrect": 556,
+        "allAccuracyPct": 96,
+        "docsAllPrimaryCorrect": 52,
+        "docsAllCorrect": 45
+      },
+      "nilBlank": {
+        "fields": 12,
+        "primaryFields": 8
+      },
+      "failureByField": {
+        "profitLoss": {
+          "truth-not-in-document": 1,
+          "model-omitted": 1
+        },
+        "companyNumber": {
+          "model-wrong-not-printed": 1,
+          "page-selection-miss": 1
+        },
+        "averageEmployees": {
+          "truth-not-in-document": 5,
+          "model-omitted": 5,
+          "page-selection-miss": 1
+        },
+        "cashAtBank": {
+          "model-omitted": 2,
+          "truth-not-in-document": 2
+        },
+        "currentAssets": {
+          "truth-not-in-document": 6,
+          "model-misread": 3,
+          "model-omitted": 1
+        },
+        "debtors": {
+          "truth-not-in-document": 5,
+          "model-omitted": 2
+        },
+        "creditorsWithinOneYear": {
+          "truth-not-in-document": 4,
+          "model-misread": 1
+        },
+        "netCurrentAssets": {
+          "model-misread": 1,
+          "truth-not-in-document": 3,
+          "model-omitted": 2
+        },
+        "totalAssetsLessCurrentLiabilities": {
+          "model-misread": 1,
+          "truth-not-in-document": 3,
+          "model-omitted": 1
+        },
+        "netAssets": {
+          "truth-not-in-document": 2,
+          "model-misread": 1
+        },
+        "provisions": {
+          "model-omitted": 1,
+          "model-misread": 3
+        },
+        "creditorsAfterOneYear": {
+          "model-omitted": 1,
+          "model-misread": 1
+        },
+        "fixedAssets": {
+          "model-misread": 1,
+          "model-omitted": 1
+        },
+        "equity": {
+          "model-misread": 1,
+          "truth-not-in-document": 1
+        }
+      },
+      "perDocument": [
+        {
+          "id": "s001",
+          "primary": "4/4",
+          "all": "5/5",
+          "validatorsPassed": true,
+          "seconds": 40.9,
+          "wrong": []
+        },
+        {
+          "id": "s002",
+          "primary": "9/10",
+          "all": "10/11",
+          "validatorsPassed": true,
+          "seconds": 88.9,
+          "wrong": [
+            {
+              "field": "profitLoss",
+              "category": "truth-not-in-document"
+            }
+          ]
+        },
+        {
+          "id": "s003",
+          "primary": "8/8",
+          "all": "10/10",
+          "validatorsPassed": true,
+          "seconds": 47.1,
+          "wrong": []
+        },
+        {
+          "id": "s004",
+          "primary": "6/6",
+          "all": "7/7",
+          "validatorsPassed": true,
+          "seconds": 96.4,
+          "wrong": []
+        },
+        {
+          "id": "s005",
+          "primary": "5/5",
+          "all": "5/6",
+          "validatorsPassed": true,
+          "seconds": 36.2,
+          "wrong": [
+            {
+              "field": "companyNumber",
+              "category": "model-wrong-not-printed"
+            }
+          ]
+        },
+        {
+          "id": "s006",
+          "primary": "8/8",
+          "all": "9/10",
+          "validatorsPassed": true,
+          "seconds": 48.4,
+          "wrong": [
+            {
+              "field": "averageEmployees",
+              "category": "truth-not-in-document"
+            }
+          ]
+        },
+        {
+          "id": "s007",
+          "primary": "6/6",
+          "all": "7/7",
+          "validatorsPassed": true,
+          "seconds": 46.2,
+          "wrong": []
+        },
+        {
+          "id": "s008",
+          "primary": "11/11",
+          "all": "13/13",
+          "validatorsPassed": true,
+          "seconds": 55.8,
+          "wrong": []
+        },
+        {
+          "id": "s009",
+          "primary": "9/9",
+          "all": "11/11",
+          "validatorsPassed": true,
+          "seconds": 101.1,
+          "wrong": []
+        },
+        {
+          "id": "s010",
+          "primary": "9/9",
+          "all": "10/11",
+          "validatorsPassed": true,
+          "seconds": 95.2,
+          "wrong": [
+            {
+              "field": "averageEmployees",
+              "category": "model-omitted"
+            }
+          ]
+        },
+        {
+          "id": "s011",
+          "primary": "3/4",
+          "all": "4/5",
+          "validatorsPassed": true,
+          "seconds": 33.2,
+          "wrong": [
+            {
+              "field": "cashAtBank",
+              "category": "model-omitted"
+            }
+          ]
+        },
+        {
+          "id": "s012",
+          "primary": "8/8",
+          "all": "10/10",
+          "validatorsPassed": true,
+          "seconds": 48.7,
+          "wrong": []
+        },
+        {
+          "id": "s013",
+          "primary": "2/8",
+          "all": "4/10",
+          "validatorsPassed": true,
+          "seconds": 41.3,
+          "wrong": [
+            {
+              "field": "currentAssets",
+              "category": "truth-not-in-document"
+            },
+            {
+              "field": "debtors",
+              "category": "truth-not-in-document"
+            },
+            {
+              "field": "cashAtBank",
+              "category": "truth-not-in-document"
+            },
+            {
+              "field": "creditorsWithinOneYear",
+              "category": "truth-not-in-document"
+            },
+            {
+              "field": "netCurrentAssets",
+              "category": "model-misread"
+            },
+            {
+              "field": "totalAssetsLessCurrentLiabilities",
+              "category": "model-misread"
+            }
+          ]
+        },
+        {
+          "id": "s014",
+          "primary": "8/8",
+          "all": "9/9",
+          "validatorsPassed": true,
+          "seconds": 42.2,
+          "wrong": []
+        },
+        {
+          "id": "s015",
+          "primary": "9/9",
+          "all": "10/10",
+          "validatorsPassed": true,
+          "seconds": 100.3,
+          "wrong": []
+        },
+        {
+          "id": "s016",
+          "primary": "8/8",
+          "all": "10/10",
+          "validatorsPassed": true,
+          "seconds": 41.3,
+          "wrong": []
+        },
+        {
+          "id": "s017",
+          "primary": "8/8",
+          "all": "9/9",
+          "validatorsPassed": true,
+          "seconds": 87,
+          "wrong": []
+        },
+        {
+          "id": "s018",
+          "primary": "11/11",
+          "all": "11/11",
+          "validatorsPassed": true,
+          "seconds": 88.8,
+          "wrong": []
+        },
+        {
+          "id": "s019",
+          "primary": "7/7",
+          "all": "8/8",
+          "validatorsPassed": true,
+          "seconds": 41.7,
+          "wrong": []
+        },
+        {
+          "id": "s020",
+          "primary": "2/7",
+          "all": "3/8",
+          "validatorsPassed": true,
+          "seconds": 98.6,
+          "wrong": [
+            {
+              "field": "currentAssets",
+              "category": "truth-not-in-document"
+            },
+            {
+              "field": "debtors",
+              "category": "truth-not-in-document"
+            },
+            {
+              "field": "netCurrentAssets",
+              "category": "truth-not-in-document"
+            },
+            {
+              "field": "totalAssetsLessCurrentLiabilities",
+              "category": "truth-not-in-document"
+            },
+            {
+              "field": "netAssets",
+              "category": "truth-not-in-document"
+            }
+          ]
+        },
+        {
+          "id": "s021",
+          "primary": "10/10",
+          "all": "12/12",
+          "validatorsPassed": true,
+          "seconds": 98.5,
+          "wrong": []
+        },
+        {
+          "id": "s022",
+          "primary": "11/11",
+          "all": "12/13",
+          "validatorsPassed": true,
+          "seconds": 89.4,
+          "wrong": [
+            {
+              "field": "averageEmployees",
+              "category": "model-omitted"
+            }
+          ]
+        },
+        {
+          "id": "s023",
+          "primary": "4/8",
+          "all": "5/10",
+          "validatorsPassed": true,
+          "seconds": 47.2,
+          "wrong": [
+            {
+              "field": "averageEmployees",
+              "category": "truth-not-in-document"
+            },
+            {
+              "field": "currentAssets",
+              "category": "truth-not-in-document"
+            },
+            {
+              "field": "debtors",
+              "category": "truth-not-in-document"
+            },
+            {
+              "field": "cashAtBank",
+              "category": "model-omitted"
+            },
+            {
+              "field": "creditorsWithinOneYear",
+              "category": "truth-not-in-document"
+            }
+          ]
+        },
+        {
+          "id": "s024",
+          "primary": "4/4",
+          "all": "5/5",
+          "validatorsPassed": false,
+          "seconds": 40.1,
+          "wrong": []
+        },
+        {
+          "id": "s025",
+          "primary": "8/8",
+          "all": "10/10",
+          "validatorsPassed": true,
+          "seconds": 98.3,
+          "wrong": []
+        },
+        {
+          "id": "s026",
+          "primary": "4/4",
+          "all": "5/6",
+          "validatorsPassed": true,
+          "seconds": 38.6,
+          "wrong": [
+            {
+              "field": "averageEmployees",
+              "category": "truth-not-in-document"
+            }
+          ]
+        },
+        {
+          "id": "s027",
+          "primary": "8/9",
+          "all": "8/9",
+          "validatorsPassed": true,
+          "seconds": 44.6,
+          "wrong": [
+            {
+              "field": "debtors",
+              "category": "truth-not-in-document"
+            }
+          ]
+        },
+        {
+          "id": "s028",
+          "primary": "7/11",
+          "all": "9/13",
+          "validatorsPassed": true,
+          "seconds": 47.3,
+          "wrong": [
+            {
+              "field": "currentAssets",
+              "category": "truth-not-in-document"
+            },
+            {
+              "field": "debtors",
+              "category": "truth-not-in-document"
+            },
+            {
+              "field": "cashAtBank",
+              "category": "truth-not-in-document"
+            },
+            {
+              "field": "provisions",
+              "category": "model-omitted"
+            }
+          ]
+        },
+        {
+          "id": "s029",
+          "primary": "8/10",
+          "all": "9/11",
+          "validatorsPassed": true,
+          "seconds": 41.9,
+          "wrong": [
+            {
+              "field": "creditorsAfterOneYear",
+              "category": "model-omitted"
+            },
+            {
+              "field": "provisions",
+              "category": "model-misread"
+            }
+          ]
+        },
+        {
+          "id": "s030",
+          "primary": "7/7",
+          "all": "8/8",
+          "validatorsPassed": true,
+          "seconds": 47.1,
+          "wrong": []
+        },
+        {
+          "id": "s031",
+          "primary": "7/7",
+          "all": "9/9",
+          "validatorsPassed": true,
+          "seconds": 47,
+          "wrong": []
+        },
+        {
+          "id": "s032",
+          "primary": "11/11",
+          "all": "12/13",
+          "validatorsPassed": true,
+          "seconds": 45.3,
+          "wrong": [
+            {
+              "field": "averageEmployees",
+              "category": "truth-not-in-document"
+            }
+          ]
+        },
+        {
+          "id": "s033",
+          "primary": "10/10",
+          "all": "11/11",
+          "validatorsPassed": true,
+          "seconds": 108.6,
+          "wrong": []
+        },
+        {
+          "id": "s034",
+          "primary": "10/10",
+          "all": "11/11",
+          "validatorsPassed": true,
+          "seconds": 95.3,
+          "wrong": []
+        },
+        {
+          "id": "s035",
+          "primary": "8/8",
+          "all": "9/9",
+          "validatorsPassed": true,
+          "seconds": 48.7,
+          "wrong": []
+        },
+        {
+          "id": "s036",
+          "primary": "11/11",
+          "all": "13/13",
+          "validatorsPassed": true,
+          "seconds": 101.9,
+          "wrong": []
+        },
+        {
+          "id": "s037",
+          "primary": "12/12",
+          "all": "14/14",
+          "validatorsPassed": true,
+          "seconds": 49.9,
+          "wrong": []
+        },
+        {
+          "id": "s038",
+          "primary": "8/8",
+          "all": "9/9",
+          "validatorsPassed": true,
+          "seconds": 42.8,
+          "wrong": []
+        },
+        {
+          "id": "s039",
+          "primary": "8/9",
+          "all": "9/11",
+          "validatorsPassed": true,
+          "seconds": 90.6,
+          "wrong": [
+            {
+              "field": "averageEmployees",
+              "category": "model-omitted"
+            },
+            {
+              "field": "provisions",
+              "category": "model-misread"
+            }
+          ]
+        },
+        {
+          "id": "s040",
+          "primary": "10/10",
+          "all": "11/11",
+          "validatorsPassed": true,
+          "seconds": 96.6,
+          "wrong": []
+        },
+        {
+          "id": "s041",
+          "primary": "7/7",
+          "all": "8/8",
+          "validatorsPassed": true,
+          "seconds": 46.4,
+          "wrong": []
+        },
+        {
+          "id": "s042",
+          "primary": "10/11",
+          "all": "10/12",
+          "validatorsPassed": true,
+          "seconds": 50.1,
+          "wrong": [
+            {
+              "field": "companyNumber",
+              "category": "page-selection-miss"
+            },
+            {
+              "field": "creditorsAfterOneYear",
+              "category": "model-misread"
+            }
+          ]
+        },
+        {
+          "id": "s043",
+          "primary": "11/12",
+          "all": "12/13",
+          "validatorsPassed": true,
+          "seconds": 47.9,
+          "wrong": [
+            {
+              "field": "profitLoss",
+              "category": "model-omitted"
+            }
+          ]
+        },
+        {
+          "id": "s044",
+          "primary": "4/8",
+          "all": "5/9",
+          "validatorsPassed": true,
+          "seconds": 108.8,
+          "wrong": [
+            {
+              "field": "currentAssets",
+              "category": "truth-not-in-document"
+            },
+            {
+              "field": "creditorsWithinOneYear",
+              "category": "truth-not-in-document"
+            },
+            {
+              "field": "netCurrentAssets",
+              "category": "truth-not-in-document"
+            },
+            {
+              "field": "totalAssetsLessCurrentLiabilities",
+              "category": "truth-not-in-document"
+            }
+          ]
+        },
+        {
+          "id": "s045",
+          "primary": "6/7",
+          "all": "7/8",
+          "validatorsPassed": true,
+          "seconds": 41,
+          "wrong": [
+            {
+              "field": "debtors",
+              "category": "model-omitted"
+            }
+          ]
+        },
+        {
+          "id": "s046",
+          "primary": "5/6",
+          "all": "7/8",
+          "validatorsPassed": true,
+          "seconds": 47.3,
+          "wrong": [
+            {
+              "field": "currentAssets",
+              "category": "model-misread"
+            }
+          ]
+        },
+        {
+          "id": "s047",
+          "primary": "7/8",
+          "all": "9/10",
+          "validatorsPassed": true,
+          "seconds": 105.7,
+          "wrong": [
+            {
+              "field": "debtors",
+              "category": "model-omitted"
+            }
+          ]
+        },
+        {
+          "id": "s048",
+          "primary": "9/10",
+          "all": "10/11",
+          "validatorsPassed": true,
+          "seconds": 99.3,
+          "wrong": [
+            {
+              "field": "provisions",
+              "category": "model-misread"
+            }
+          ]
+        },
+        {
+          "id": "s049",
+          "primary": "9/9",
+          "all": "11/11",
+          "validatorsPassed": true,
+          "seconds": 97.1,
+          "wrong": []
+        },
+        {
+          "id": "s050",
+          "primary": "12/12",
+          "all": "14/14",
+          "validatorsPassed": true,
+          "seconds": 102.3,
+          "wrong": []
+        },
+        {
+          "id": "s051",
+          "primary": "6/6",
+          "all": "7/7",
+          "validatorsPassed": true,
+          "seconds": 47.9,
+          "wrong": []
+        },
+        {
+          "id": "s052",
+          "primary": "8/8",
+          "all": "10/10",
+          "validatorsPassed": true,
+          "seconds": 47.8,
+          "wrong": []
+        },
+        {
+          "id": "s053",
+          "primary": "8/8",
+          "all": "9/9",
+          "validatorsPassed": true,
+          "seconds": 48.4,
+          "wrong": []
+        },
+        {
+          "id": "s054",
+          "primary": "1/8",
+          "all": "2/10",
+          "validatorsPassed": true,
+          "seconds": 42.6,
+          "wrong": [
+            {
+              "field": "averageEmployees",
+              "category": "model-omitted"
+            },
+            {
+              "field": "fixedAssets",
+              "category": "model-misread"
+            },
+            {
+              "field": "currentAssets",
+              "category": "model-misread"
+            },
+            {
+              "field": "creditorsWithinOneYear",
+              "category": "model-misread"
+            },
+            {
+              "field": "netCurrentAssets",
+              "category": "model-omitted"
+            },
+            {
+              "field": "totalAssetsLessCurrentLiabilities",
+              "category": "model-omitted"
+            },
+            {
+              "field": "netAssets",
+              "category": "model-misread"
+            },
+            {
+              "field": "equity",
+              "category": "model-misread"
+            }
+          ]
+        },
+        {
+          "id": "s055",
+          "primary": "7/7",
+          "all": "8/9",
+          "validatorsPassed": true,
+          "seconds": 42.5,
+          "wrong": [
+            {
+              "field": "averageEmployees",
+              "category": "model-omitted"
+            }
+          ]
+        },
+        {
+          "id": "s056",
+          "primary": "3/5",
+          "all": "4/6",
+          "validatorsPassed": true,
+          "seconds": 44.3,
+          "wrong": [
+            {
+              "field": "currentAssets",
+              "category": "model-omitted"
+            },
+            {
+              "field": "netCurrentAssets",
+              "category": "model-omitted"
+            }
+          ]
+        },
+        {
+          "id": "s057",
+          "primary": "5/6",
+          "all": "6/7",
+          "validatorsPassed": true,
+          "seconds": 43.8,
+          "wrong": [
+            {
+              "field": "currentAssets",
+              "category": "model-misread"
+            }
+          ]
+        },
+        {
+          "id": "s058",
+          "primary": "9/9",
+          "all": "9/10",
+          "validatorsPassed": true,
+          "seconds": 43,
+          "wrong": [
+            {
+              "field": "averageEmployees",
+              "category": "page-selection-miss"
+            }
+          ]
+        },
+        {
+          "id": "s059",
+          "primary": "8/8",
+          "all": "9/9",
+          "validatorsPassed": true,
+          "seconds": 42.9,
+          "wrong": []
+        },
+        {
+          "id": "s060",
+          "primary": "8/8",
+          "all": "10/10",
+          "validatorsPassed": true,
+          "seconds": 49.5,
+          "wrong": []
+        },
+        {
+          "id": "s061",
+          "primary": "3/9",
+          "all": "5/11",
+          "validatorsPassed": true,
+          "seconds": 46.9,
+          "wrong": [
+            {
+              "field": "fixedAssets",
+              "category": "model-omitted"
+            },
+            {
+              "field": "currentAssets",
+              "category": "truth-not-in-document"
+            },
+            {
+              "field": "netCurrentAssets",
+              "category": "truth-not-in-document"
+            },
+            {
+              "field": "totalAssetsLessCurrentLiabilities",
+              "category": "truth-not-in-document"
+            },
+            {
+              "field": "netAssets",
+              "category": "truth-not-in-document"
+            },
+            {
+              "field": "equity",
+              "category": "truth-not-in-document"
+            }
+          ]
+        },
+        {
+          "id": "s062",
+          "primary": "8/8",
+          "all": "9/9",
+          "validatorsPassed": true,
+          "seconds": 43.7,
+          "wrong": []
+        },
+        {
+          "id": "s063",
+          "primary": "7/8",
+          "all": "8/10",
+          "validatorsPassed": true,
+          "seconds": 43,
+          "wrong": [
+            {
+              "field": "averageEmployees",
+              "category": "truth-not-in-document"
+            },
+            {
+              "field": "creditorsWithinOneYear",
+              "category": "truth-not-in-document"
+            }
+          ]
+        },
+        {
+          "id": "s064",
+          "primary": "9/9",
+          "all": "11/11",
+          "validatorsPassed": true,
+          "seconds": 48.1,
+          "wrong": []
+        }
+      ]
+    },
+    {
+      "label": "gemma4-31b-ocr-multi",
+      "model": "gemma4:31b",
+      "mode": "ocr",
+      "pages": "multi",
+      "docs": 64,
+      "meanPagesSent": 2.6,
+      "primaryScored": 529,
+      "primaryCorrect": 466,
+      "primaryAccuracy": 0.8809,
+      "allScored": 621,
+      "allCorrect": 545,
+      "allAccuracy": 0.8776,
+      "docsAllPrimaryCorrect": 41,
+      "docsAllCorrect": 35,
+      "validatorPass": 60,
+      "parseFailures": 0,
+      "meanSecondsPerDoc": 58.2,
+      "totalSeconds": 3724,
+      "fieldAccuracy": {
+        "companyNumber": {
+          "scored": 60,
+          "correct": 58
+        },
+        "periodEnd": {
+          "scored": 64,
+          "correct": 63
+        },
+        "cashAtBank": {
+          "scored": 43,
+          "correct": 37
+        },
+        "netAssets": {
+          "scored": 51,
+          "correct": 45
+        },
+        "equity": {
+          "scored": 59,
+          "correct": 54
+        },
+        "profitLoss": {
+          "scored": 2,
+          "correct": 1
+        },
+        "currentAssets": {
+          "scored": 58,
+          "correct": 50
+        },
+        "debtors": {
+          "scored": 33,
+          "correct": 26
+        },
+        "creditorsWithinOneYear": {
+          "scored": 48,
+          "correct": 41
+        },
+        "netCurrentAssets": {
+          "scored": 58,
+          "correct": 51
+        },
+        "totalAssetsLessCurrentLiabilities": {
+          "scored": 53,
+          "correct": 46
+        },
+        "averageEmployees": {
+          "scored": 32,
+          "correct": 21
+        },
+        "fixedAssets": {
+          "scored": 30,
+          "correct": 28
+        },
+        "creditorsAfterOneYear": {
+          "scored": 9,
+          "correct": 7
+        },
+        "provisions": {
+          "scored": 20,
+          "correct": 16
+        },
+        "turnover": {
+          "scored": 1,
+          "correct": 1
+        }
+      },
+      "failureCategories": {
+        "model-omitted": 17,
+        "truth-not-in-document": 39,
+        "model-misread": 16,
+        "page-selection-miss": 4
+      },
+      "adjusted": {
+        "primaryScored": 502,
+        "primaryCorrect": 466,
+        "primaryAccuracyPct": 92.8,
+        "allScored": 589,
+        "allCorrect": 545,
+        "allAccuracyPct": 92.5,
+        "docsAllPrimaryCorrect": 46,
+        "docsAllCorrect": 43
+      },
+      "adjustedStrict": {
+        "primaryScored": 492,
+        "primaryCorrect": 466,
+        "primaryAccuracyPct": 94.7,
+        "allScored": 579,
+        "allCorrect": 545,
+        "allAccuracyPct": 94.1,
+        "docsAllPrimaryCorrect": 49,
+        "docsAllCorrect": 45
+      },
+      "nilBlank": {
+        "fields": 11,
+        "primaryFields": 7
+      },
+      "failureByField": {
+        "netAssets": {
+          "model-omitted": 1,
+          "truth-not-in-document": 3,
+          "model-misread": 2
+        },
+        "profitLoss": {
+          "truth-not-in-document": 1
+        },
+        "averageEmployees": {
+          "truth-not-in-document": 5,
+          "model-omitted": 5,
+          "page-selection-miss": 1
+        },
+        "cashAtBank": {
+          "model-omitted": 2,
+          "truth-not-in-document": 3,
+          "model-misread": 1
+        },
+        "currentAssets": {
+          "truth-not-in-document": 6,
+          "model-misread": 1,
+          "model-omitted": 1
+        },
+        "debtors": {
+          "truth-not-in-document": 5,
+          "model-omitted": 1,
+          "model-misread": 1
+        },
+        "creditorsWithinOneYear": {
+          "truth-not-in-document": 4,
+          "page-selection-miss": 2,
+          "model-misread": 1
+        },
+        "netCurrentAssets": {
+          "model-misread": 2,
+          "truth-not-in-document": 3,
+          "model-omitted": 2
+        },
+        "totalAssetsLessCurrentLiabilities": {
+          "model-misread": 1,
+          "truth-not-in-document": 5,
+          "model-omitted": 1
+        },
+        "equity": {
+          "model-misread": 3,
+          "truth-not-in-document": 2
+        },
+        "companyNumber": {
+          "truth-not-in-document": 1,
+          "page-selection-miss": 1
+        },
+        "periodEnd": {
+          "truth-not-in-document": 1
+        },
+        "provisions": {
+          "model-omitted": 2,
+          "model-misread": 2
+        },
+        "creditorsAfterOneYear": {
+          "model-omitted": 1,
+          "model-misread": 1
+        },
+        "fixedAssets": {
+          "model-misread": 1,
+          "model-omitted": 1
+        }
+      },
+      "perDocument": [
+        {
+          "id": "s001",
+          "primary": "3/4",
+          "all": "4/5",
+          "validatorsPassed": true,
+          "seconds": 35.8,
+          "wrong": [
+            {
+              "field": "netAssets",
+              "category": "model-omitted"
+            }
+          ]
+        },
+        {
+          "id": "s002",
+          "primary": "9/10",
+          "all": "10/11",
+          "validatorsPassed": true,
+          "seconds": 88,
+          "wrong": [
+            {
+              "field": "profitLoss",
+              "category": "truth-not-in-document"
+            }
+          ]
+        },
+        {
+          "id": "s003",
+          "primary": "8/8",
+          "all": "10/10",
+          "validatorsPassed": true,
+          "seconds": 41.8,
+          "wrong": []
+        },
+        {
+          "id": "s004",
+          "primary": "6/6",
+          "all": "7/7",
+          "validatorsPassed": true,
+          "seconds": 86.6,
+          "wrong": []
+        },
+        {
+          "id": "s005",
+          "primary": "5/5",
+          "all": "6/6",
+          "validatorsPassed": true,
+          "seconds": 37,
+          "wrong": []
+        },
+        {
+          "id": "s006",
+          "primary": "8/8",
+          "all": "9/10",
+          "validatorsPassed": true,
+          "seconds": 46,
+          "wrong": [
+            {
+              "field": "averageEmployees",
+              "category": "truth-not-in-document"
+            }
+          ]
+        },
+        {
+          "id": "s007",
+          "primary": "6/6",
+          "all": "7/7",
+          "validatorsPassed": true,
+          "seconds": 45,
+          "wrong": []
+        },
+        {
+          "id": "s008",
+          "primary": "11/11",
+          "all": "13/13",
+          "validatorsPassed": true,
+          "seconds": 55.6,
+          "wrong": []
+        },
+        {
+          "id": "s009",
+          "primary": "9/9",
+          "all": "11/11",
+          "validatorsPassed": true,
+          "seconds": 100.5,
+          "wrong": []
+        },
+        {
+          "id": "s010",
+          "primary": "9/9",
+          "all": "10/11",
+          "validatorsPassed": true,
+          "seconds": 83.6,
+          "wrong": [
+            {
+              "field": "averageEmployees",
+              "category": "model-omitted"
+            }
+          ]
+        },
+        {
+          "id": "s011",
+          "primary": "3/4",
+          "all": "4/5",
+          "validatorsPassed": true,
+          "seconds": 31.8,
+          "wrong": [
+            {
+              "field": "cashAtBank",
+              "category": "model-omitted"
+            }
+          ]
+        },
+        {
+          "id": "s012",
+          "primary": "8/8",
+          "all": "10/10",
+          "validatorsPassed": true,
+          "seconds": 44,
+          "wrong": []
+        },
+        {
+          "id": "s013",
+          "primary": "2/8",
+          "all": "4/10",
+          "validatorsPassed": true,
+          "seconds": 38.4,
+          "wrong": [
+            {
+              "field": "currentAssets",
+              "category": "truth-not-in-document"
+            },
+            {
+              "field": "debtors",
+              "category": "truth-not-in-document"
+            },
+            {
+              "field": "cashAtBank",
+              "category": "truth-not-in-document"
+            },
+            {
+              "field": "creditorsWithinOneYear",
+              "category": "truth-not-in-document"
+            },
+            {
+              "field": "netCurrentAssets",
+              "category": "model-misread"
+            },
+            {
+              "field": "totalAssetsLessCurrentLiabilities",
+              "category": "model-misread"
+            }
+          ]
+        },
+        {
+          "id": "s014",
+          "primary": "8/8",
+          "all": "9/9",
+          "validatorsPassed": true,
+          "seconds": 38.6,
+          "wrong": []
+        },
+        {
+          "id": "s015",
+          "primary": "9/9",
+          "all": "10/10",
+          "validatorsPassed": true,
+          "seconds": 103.6,
+          "wrong": []
+        },
+        {
+          "id": "s016",
+          "primary": "8/8",
+          "all": "10/10",
+          "validatorsPassed": true,
+          "seconds": 38.4,
+          "wrong": []
+        },
+        {
+          "id": "s017",
+          "primary": "8/8",
+          "all": "9/9",
+          "validatorsPassed": true,
+          "seconds": 83.1,
+          "wrong": []
+        },
+        {
+          "id": "s018",
+          "primary": "11/11",
+          "all": "11/11",
+          "validatorsPassed": true,
+          "seconds": 80.4,
+          "wrong": []
+        },
+        {
+          "id": "s019",
+          "primary": "7/7",
+          "all": "8/8",
+          "validatorsPassed": true,
+          "seconds": 39.2,
+          "wrong": []
+        },
+        {
+          "id": "s020",
+          "primary": "2/7",
+          "all": "3/8",
+          "validatorsPassed": true,
+          "seconds": 89.4,
+          "wrong": [
+            {
+              "field": "currentAssets",
+              "category": "truth-not-in-document"
+            },
+            {
+              "field": "debtors",
+              "category": "truth-not-in-document"
+            },
+            {
+              "field": "netCurrentAssets",
+              "category": "truth-not-in-document"
+            },
+            {
+              "field": "totalAssetsLessCurrentLiabilities",
+              "category": "truth-not-in-document"
+            },
+            {
+              "field": "netAssets",
+              "category": "truth-not-in-document"
+            }
+          ]
+        },
+        {
+          "id": "s021",
+          "primary": "9/10",
+          "all": "11/12",
+          "validatorsPassed": false,
+          "seconds": 93.1,
+          "wrong": [
+            {
+              "field": "cashAtBank",
+              "category": "model-misread"
+            }
+          ]
+        },
+        {
+          "id": "s022",
+          "primary": "11/11",
+          "all": "12/13",
+          "validatorsPassed": true,
+          "seconds": 84.4,
+          "wrong": [
+            {
+              "field": "averageEmployees",
+              "category": "model-omitted"
+            }
+          ]
+        },
+        {
+          "id": "s023",
+          "primary": "1/8",
+          "all": "2/10",
+          "validatorsPassed": true,
+          "seconds": 41.2,
+          "wrong": [
+            {
+              "field": "averageEmployees",
+              "category": "truth-not-in-document"
+            },
+            {
+              "field": "currentAssets",
+              "category": "truth-not-in-document"
+            },
+            {
+              "field": "debtors",
+              "category": "truth-not-in-document"
+            },
+            {
+              "field": "cashAtBank",
+              "category": "model-omitted"
+            },
+            {
+              "field": "creditorsWithinOneYear",
+              "category": "truth-not-in-document"
+            },
+            {
+              "field": "netCurrentAssets",
+              "category": "model-misread"
+            },
+            {
+              "field": "netAssets",
+              "category": "model-misread"
+            },
+            {
+              "field": "equity",
+              "category": "model-misread"
+            }
+          ]
+        },
+        {
+          "id": "s024",
+          "primary": "0/4",
+          "all": "0/5",
+          "validatorsPassed": true,
+          "seconds": 44,
+          "wrong": [
+            {
+              "field": "companyNumber",
+              "category": "truth-not-in-document"
+            },
+            {
+              "field": "periodEnd",
+              "category": "truth-not-in-document"
+            },
+            {
+              "field": "cashAtBank",
+              "category": "truth-not-in-document"
+            },
+            {
+              "field": "netAssets",
+              "category": "truth-not-in-document"
+            },
+            {
+              "field": "equity",
+              "category": "truth-not-in-document"
+            }
+          ]
+        },
+        {
+          "id": "s025",
+          "primary": "8/8",
+          "all": "10/10",
+          "validatorsPassed": true,
+          "seconds": 94.5,
+          "wrong": []
+        },
+        {
+          "id": "s026",
+          "primary": "4/4",
+          "all": "5/6",
+          "validatorsPassed": true,
+          "seconds": 34,
+          "wrong": [
+            {
+              "field": "averageEmployees",
+              "category": "truth-not-in-document"
+            }
+          ]
+        },
+        {
+          "id": "s027",
+          "primary": "8/9",
+          "all": "8/9",
+          "validatorsPassed": true,
+          "seconds": 43.1,
+          "wrong": [
+            {
+              "field": "debtors",
+              "category": "truth-not-in-document"
+            }
+          ]
+        },
+        {
+          "id": "s028",
+          "primary": "7/11",
+          "all": "9/13",
+          "validatorsPassed": true,
+          "seconds": 40.4,
+          "wrong": [
+            {
+              "field": "currentAssets",
+              "category": "truth-not-in-document"
+            },
+            {
+              "field": "debtors",
+              "category": "truth-not-in-document"
+            },
+            {
+              "field": "cashAtBank",
+              "category": "truth-not-in-document"
+            },
+            {
+              "field": "provisions",
+              "category": "model-omitted"
+            }
+          ]
+        },
+        {
+          "id": "s029",
+          "primary": "8/10",
+          "all": "9/11",
+          "validatorsPassed": true,
+          "seconds": 38.3,
+          "wrong": [
+            {
+              "field": "creditorsAfterOneYear",
+              "category": "model-omitted"
+            },
+            {
+              "field": "provisions",
+              "category": "model-omitted"
+            }
+          ]
+        },
+        {
+          "id": "s030",
+          "primary": "7/7",
+          "all": "8/8",
+          "validatorsPassed": true,
+          "seconds": 43.9,
+          "wrong": []
+        },
+        {
+          "id": "s031",
+          "primary": "7/7",
+          "all": "9/9",
+          "validatorsPassed": true,
+          "seconds": 45.2,
+          "wrong": []
+        },
+        {
+          "id": "s032",
+          "primary": "11/11",
+          "all": "12/13",
+          "validatorsPassed": true,
+          "seconds": 44.4,
+          "wrong": [
+            {
+              "field": "averageEmployees",
+              "category": "truth-not-in-document"
+            }
+          ]
+        },
+        {
+          "id": "s033",
+          "primary": "10/10",
+          "all": "11/11",
+          "validatorsPassed": true,
+          "seconds": 52.9,
+          "wrong": []
+        },
+        {
+          "id": "s034",
+          "primary": "10/10",
+          "all": "11/11",
+          "validatorsPassed": true,
+          "seconds": 91.1,
+          "wrong": []
+        },
+        {
+          "id": "s035",
+          "primary": "8/8",
+          "all": "9/9",
+          "validatorsPassed": true,
+          "seconds": 49.2,
+          "wrong": []
+        },
+        {
+          "id": "s036",
+          "primary": "11/11",
+          "all": "13/13",
+          "validatorsPassed": true,
+          "seconds": 105.1,
+          "wrong": []
+        },
+        {
+          "id": "s037",
+          "primary": "12/12",
+          "all": "14/14",
+          "validatorsPassed": true,
+          "seconds": 104.8,
+          "wrong": []
+        },
+        {
+          "id": "s038",
+          "primary": "8/8",
+          "all": "9/9",
+          "validatorsPassed": true,
+          "seconds": 39.2,
+          "wrong": []
+        },
+        {
+          "id": "s039",
+          "primary": "8/9",
+          "all": "9/11",
+          "validatorsPassed": true,
+          "seconds": 40.9,
+          "wrong": [
+            {
+              "field": "averageEmployees",
+              "category": "model-omitted"
+            },
+            {
+              "field": "provisions",
+              "category": "model-misread"
+            }
+          ]
+        },
+        {
+          "id": "s040",
+          "primary": "10/10",
+          "all": "11/11",
+          "validatorsPassed": true,
+          "seconds": 90.1,
+          "wrong": []
+        },
+        {
+          "id": "s041",
+          "primary": "7/7",
+          "all": "8/8",
+          "validatorsPassed": true,
+          "seconds": 41.4,
+          "wrong": []
+        },
+        {
+          "id": "s042",
+          "primary": "8/11",
+          "all": "8/12",
+          "validatorsPassed": false,
+          "seconds": 45.3,
+          "wrong": [
+            {
+              "field": "companyNumber",
+              "category": "page-selection-miss"
+            },
+            {
+              "field": "creditorsWithinOneYear",
+              "category": "page-selection-miss"
+            },
+            {
+              "field": "totalAssetsLessCurrentLiabilities",
+              "category": "truth-not-in-document"
+            },
+            {
+              "field": "creditorsAfterOneYear",
+              "category": "model-misread"
+            }
+          ]
+        },
+        {
+          "id": "s043",
+          "primary": "12/12",
+          "all": "13/13",
+          "validatorsPassed": true,
+          "seconds": 41.6,
+          "wrong": []
+        },
+        {
+          "id": "s044",
+          "primary": "4/8",
+          "all": "5/9",
+          "validatorsPassed": true,
+          "seconds": 95.7,
+          "wrong": [
+            {
+              "field": "currentAssets",
+              "category": "truth-not-in-document"
+            },
+            {
+              "field": "creditorsWithinOneYear",
+              "category": "truth-not-in-document"
+            },
+            {
+              "field": "netCurrentAssets",
+              "category": "truth-not-in-document"
+            },
+            {
+              "field": "totalAssetsLessCurrentLiabilities",
+              "category": "truth-not-in-document"
+            }
+          ]
+        },
+        {
+          "id": "s045",
+          "primary": "6/7",
+          "all": "7/8",
+          "validatorsPassed": true,
+          "seconds": 38.6,
+          "wrong": [
+            {
+              "field": "debtors",
+              "category": "model-omitted"
+            }
+          ]
+        },
+        {
+          "id": "s046",
+          "primary": "6/6",
+          "all": "8/8",
+          "validatorsPassed": true,
+          "seconds": 41.8,
+          "wrong": []
+        },
+        {
+          "id": "s047",
+          "primary": "6/8",
+          "all": "8/10",
+          "validatorsPassed": false,
+          "seconds": 95.3,
+          "wrong": [
+            {
+              "field": "debtors",
+              "category": "model-misread"
+            },
+            {
+              "field": "creditorsWithinOneYear",
+              "category": "page-selection-miss"
+            }
+          ]
+        },
+        {
+          "id": "s048",
+          "primary": "9/10",
+          "all": "10/11",
+          "validatorsPassed": true,
+          "seconds": 95,
+          "wrong": [
+            {
+              "field": "provisions",
+              "category": "model-misread"
+            }
+          ]
+        },
+        {
+          "id": "s049",
+          "primary": "8/9",
+          "all": "10/11",
+          "validatorsPassed": true,
+          "seconds": 85.7,
+          "wrong": [
+            {
+              "field": "totalAssetsLessCurrentLiabilities",
+              "category": "truth-not-in-document"
+            }
+          ]
+        },
+        {
+          "id": "s050",
+          "primary": "12/12",
+          "all": "14/14",
+          "validatorsPassed": true,
+          "seconds": 104.9,
+          "wrong": []
+        },
+        {
+          "id": "s051",
+          "primary": "6/6",
+          "all": "7/7",
+          "validatorsPassed": true,
+          "seconds": 44.7,
+          "wrong": []
+        },
+        {
+          "id": "s052",
+          "primary": "8/8",
+          "all": "10/10",
+          "validatorsPassed": true,
+          "seconds": 45.6,
+          "wrong": []
+        },
+        {
+          "id": "s053",
+          "primary": "8/8",
+          "all": "9/9",
+          "validatorsPassed": true,
+          "seconds": 43.1,
+          "wrong": []
+        },
+        {
+          "id": "s054",
+          "primary": "1/8",
+          "all": "2/10",
+          "validatorsPassed": true,
+          "seconds": 37.3,
+          "wrong": [
+            {
+              "field": "averageEmployees",
+              "category": "model-omitted"
+            },
+            {
+              "field": "fixedAssets",
+              "category": "model-misread"
+            },
+            {
+              "field": "currentAssets",
+              "category": "model-misread"
+            },
+            {
+              "field": "creditorsWithinOneYear",
+              "category": "model-misread"
+            },
+            {
+              "field": "netCurrentAssets",
+              "category": "model-omitted"
+            },
+            {
+              "field": "totalAssetsLessCurrentLiabilities",
+              "category": "model-omitted"
+            },
+            {
+              "field": "netAssets",
+              "category": "model-misread"
+            },
+            {
+              "field": "equity",
+              "category": "model-misread"
+            }
+          ]
+        },
+        {
+          "id": "s055",
+          "primary": "7/7",
+          "all": "8/9",
+          "validatorsPassed": true,
+          "seconds": 79.1,
+          "wrong": [
+            {
+              "field": "averageEmployees",
+              "category": "model-omitted"
+            }
+          ]
+        },
+        {
+          "id": "s056",
+          "primary": "3/5",
+          "all": "4/6",
+          "validatorsPassed": true,
+          "seconds": 37.4,
+          "wrong": [
+            {
+              "field": "currentAssets",
+              "category": "model-omitted"
+            },
+            {
+              "field": "netCurrentAssets",
+              "category": "model-omitted"
+            }
+          ]
+        },
+        {
+          "id": "s057",
+          "primary": "6/6",
+          "all": "7/7",
+          "validatorsPassed": true,
+          "seconds": 39.5,
+          "wrong": []
+        },
+        {
+          "id": "s058",
+          "primary": "8/9",
+          "all": "8/10",
+          "validatorsPassed": false,
+          "seconds": 37.4,
+          "wrong": [
+            {
+              "field": "averageEmployees",
+              "category": "page-selection-miss"
+            },
+            {
+              "field": "equity",
+              "category": "model-misread"
+            }
+          ]
+        },
+        {
+          "id": "s059",
+          "primary": "8/8",
+          "all": "9/9",
+          "validatorsPassed": true,
+          "seconds": 38.1,
+          "wrong": []
+        },
+        {
+          "id": "s060",
+          "primary": "8/8",
+          "all": "10/10",
+          "validatorsPassed": true,
+          "seconds": 45.6,
+          "wrong": []
+        },
+        {
+          "id": "s061",
+          "primary": "3/9",
+          "all": "5/11",
+          "validatorsPassed": true,
+          "seconds": 37.7,
+          "wrong": [
+            {
+              "field": "fixedAssets",
+              "category": "model-omitted"
+            },
+            {
+              "field": "currentAssets",
+              "category": "truth-not-in-document"
+            },
+            {
+              "field": "netCurrentAssets",
+              "category": "truth-not-in-document"
+            },
+            {
+              "field": "totalAssetsLessCurrentLiabilities",
+              "category": "truth-not-in-document"
+            },
+            {
+              "field": "netAssets",
+              "category": "truth-not-in-document"
+            },
+            {
+              "field": "equity",
+              "category": "truth-not-in-document"
+            }
+          ]
+        },
+        {
+          "id": "s062",
+          "primary": "8/8",
+          "all": "9/9",
+          "validatorsPassed": true,
+          "seconds": 37.9,
+          "wrong": []
+        },
+        {
+          "id": "s063",
+          "primary": "7/8",
+          "all": "8/10",
+          "validatorsPassed": true,
+          "seconds": 39,
+          "wrong": [
+            {
+              "field": "averageEmployees",
+              "category": "truth-not-in-document"
+            },
+            {
+              "field": "creditorsWithinOneYear",
+              "category": "truth-not-in-document"
+            }
+          ]
+        },
+        {
+          "id": "s064",
+          "primary": "9/9",
+          "all": "11/11",
+          "validatorsPassed": true,
+          "seconds": 48.8,
+          "wrong": []
+        }
+      ]
+    }
+  ]
+}

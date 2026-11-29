@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "guidance": [
+    "If a field is explicitly marked with a dash '-', 'nil', or '0', return 0 instead of null.",
+    "Treat figures in brackets '()' as negative numbers, unless the field definition explicitly requires a positive number.",
+    "For 'creditorsWithinOneYear', 'creditorsAfterOneYear', and 'provisions', always return the value as a positive number, regardless of brackets.",
+    "Ensure 'netCurrentAssets', 'netAssets', and 'equity' are negative if the document indicates a liability or deficit.",
+    "Verify that the extracted value is from the current financial year column and not the comparative prior-year column.",
+    "When extracting directors, capture all names listed in the directors' or officers' section of the document."
+  ],
+  "options": {
+    "repairOnValidationFailure": true,
+    "dropUngroundedNumbers": false
+  },
+  "notes": "The error analysis reveals two primary issues: 1) 'Null' values being returned for fields that are logically zero or implied by the balance sheet structure (e.g., fixedAssets: 0), and 2) a systemic sign-reversal error where the extractor is incorrectly treating bracketed figures as negative for liability fields, or conversely, failing to recognize that a bracketed 'Net Current Assets' figure is a negative value. Specifically, in the provided example, the extractor returned -5364 for fields that should have been positive, suggesting it is confused by the bracketed notation in the source text. I am enabling 'repairOnValidationFailure' to allow the model to correct these mathematical inconsistencies using the accounting checks."
+}

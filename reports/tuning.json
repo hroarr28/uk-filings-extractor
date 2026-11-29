@@ -1,0 +1,688 @@
+{
+  "baseline": {
+    "version": 0,
+    "guidance": [],
+    "options": {
+      "repairOnValidationFailure": false,
+      "dropUngroundedNumbers": false
+    },
+    "notes": "Baseline: field definitions only, no extra rules, no validator-driven repair."
+  },
+  "best": {
+    "version": 2,
+    "guidance": [
+      "If a field is explicitly marked with a dash '-', 'nil', or '0', return 0 instead of null.",
+      "Treat figures in brackets '()' as negative numbers, unless the field definition explicitly requires a positive number.",
+      "For 'creditorsWithinOneYear', 'creditorsAfterOneYear', and 'provisions', always return the value as a positive number, regardless of brackets.",
+      "Ensure 'netCurrentAssets', 'netAssets', and 'equity' are negative if the document indicates a liability or deficit.",
+      "Verify that the extracted value is from the current financial year column and not the comparative prior-year column.",
+      "When extracting directors, capture all names listed in the directors' or officers' section of the document."
+    ],
+    "options": {
+      "repairOnValidationFailure": true,
+      "dropUngroundedNumbers": false
+    },
+    "notes": "The error analysis reveals two primary issues: 1) 'Null' values being returned for fields that are logically zero or implied by the balance sheet structure (e.g., fixedAssets: 0), and 2) a systemic sign-reversal error where the extractor is incorrectly treating bracketed figures as negative for liability fields, or conversely, failing to recognize that a bracketed 'Net Current Assets' figure is a negative value. Specifically, in the provided example, the extractor returned -5364 for fields that should have been positive, suggesting it is confused by the bracketed notation in the source text. I am enabling 'repairOnValidationFailure' to allow the model to correct these mathematical inconsistencies using the accounting checks."
+  },
+  "baselineTrain": {
+    "label": "v0 train",
+    "model": "gemma4:31b",
+    "configVersion": 0,
+    "splits": [
+      "train"
+    ],
+    "documents": 30,
+    "fieldsScored": 340,
+    "fieldAccuracy": 0.9706,
+    "exactFieldAccuracy": 0.9706,
+    "documentAccuracy": 0.7667,
+    "validatorPassRate": 0.9,
+    "repairRate": 0,
+    "parseFailureRate": 0,
+    "spuriousPerDoc": 0.967,
+    "perField": {
+      "companyNumber": {
+        "scored": 30,
+        "correct": 30,
+        "exact": 30,
+        "missing": 0,
+        "accuracy": 1
+      },
+      "companyName": {
+        "scored": 28,
+        "correct": 28,
+        "exact": 28,
+        "missing": 0,
+        "accuracy": 1
+      },
+      "periodEnd": {
+        "scored": 30,
+        "correct": 30,
+        "exact": 30,
+        "missing": 0,
+        "accuracy": 1
+      },
+      "averageEmployees": {
+        "scored": 17,
+        "correct": 17,
+        "exact": 17,
+        "missing": 0,
+        "accuracy": 1
+      },
+      "fixedAssets": {
+        "scored": 16,
+        "correct": 15,
+        "exact": 15,
+        "missing": 1,
+        "accuracy": 0.9375
+      },
+      "currentAssets": {
+        "scored": 24,
+        "correct": 23,
+        "exact": 23,
+        "missing": 1,
+        "accuracy": 0.9583
+      },
+      "debtors": {
+        "scored": 10,
+        "correct": 10,
+        "exact": 10,
+        "missing": 0,
+        "accuracy": 1
+      },
+      "cashAtBank": {
+        "scored": 13,
+        "correct": 13,
+        "exact": 13,
+        "missing": 0,
+        "accuracy": 1
+      },
+      "creditorsWithinOneYear": {
+        "scored": 25,
+        "correct": 25,
+        "exact": 25,
+        "missing": 0,
+        "accuracy": 1
+      },
+      "netCurrentAssets": {
+        "scored": 30,
+        "correct": 28,
+        "exact": 28,
+        "missing": 1,
+        "accuracy": 0.9333
+      },
+      "totalAssetsLessCurrentLiabilities": {
+        "scored": 29,
+        "correct": 28,
+        "exact": 28,
+        "missing": 0,
+        "accuracy": 0.9655
+      },
+      "creditorsAfterOneYear": {
+        "scored": 9,
+        "correct": 9,
+        "exact": 9,
+        "missing": 0,
+        "accuracy": 1
+      },
+      "provisions": {
+        "scored": 4,
+        "correct": 4,
+        "exact": 4,
+        "missing": 0,
+        "accuracy": 1
+      },
+      "netAssets": {
+        "scored": 28,
+        "correct": 27,
+        "exact": 27,
+        "missing": 0,
+        "accuracy": 0.9643
+      },
+      "equity": {
+        "scored": 25,
+        "correct": 24,
+        "exact": 24,
+        "missing": 0,
+        "accuracy": 0.96
+      },
+      "directors": {
+        "scored": 22,
+        "correct": 19,
+        "exact": 19,
+        "missing": 0,
+        "accuracy": 0.8636
+      }
+    },
+    "meanSecondsPerDoc": 48.3,
+    "totalSeconds": 1448,
+    "promptTokens": 46381,
+    "outputTokens": 7741
+  },
+  "baselineDev": {
+    "label": "v0 dev",
+    "model": "gemma4:31b",
+    "configVersion": 0,
+    "splits": [
+      "dev"
+    ],
+    "documents": 30,
+    "fieldsScored": 340,
+    "fieldAccuracy": 0.9294,
+    "exactFieldAccuracy": 0.9294,
+    "documentAccuracy": 0.5667,
+    "validatorPassRate": 0.9,
+    "repairRate": 0,
+    "parseFailureRate": 0,
+    "spuriousPerDoc": 0.833,
+    "perField": {
+      "companyNumber": {
+        "scored": 30,
+        "correct": 30,
+        "exact": 30,
+        "missing": 0,
+        "accuracy": 1
+      },
+      "companyName": {
+        "scored": 30,
+        "correct": 30,
+        "exact": 30,
+        "missing": 0,
+        "accuracy": 1
+      },
+      "periodEnd": {
+        "scored": 30,
+        "correct": 30,
+        "exact": 30,
+        "missing": 0,
+        "accuracy": 1
+      },
+      "averageEmployees": {
+        "scored": 20,
+        "correct": 17,
+        "exact": 17,
+        "missing": 0,
+        "accuracy": 0.85
+      },
+      "profitLoss": {
+        "scored": 1,
+        "correct": 1,
+        "exact": 1,
+        "missing": 0,
+        "accuracy": 1
+      },
+      "fixedAssets": {
+        "scored": 17,
+        "correct": 16,
+        "exact": 16,
+        "missing": 1,
+        "accuracy": 0.9412
+      },
+      "currentAssets": {
+        "scored": 27,
+        "correct": 25,
+        "exact": 25,
+        "missing": 2,
+        "accuracy": 0.9259
+      },
+      "debtors": {
+        "scored": 9,
+        "correct": 9,
+        "exact": 9,
+        "missing": 0,
+        "accuracy": 1
+      },
+      "cashAtBank": {
+        "scored": 14,
+        "correct": 13,
+        "exact": 13,
+        "missing": 0,
+        "accuracy": 0.9286
+      },
+      "creditorsWithinOneYear": {
+        "scored": 26,
+        "correct": 25,
+        "exact": 25,
+        "missing": 0,
+        "accuracy": 0.9615
+      },
+      "netCurrentAssets": {
+        "scored": 30,
+        "correct": 25,
+        "exact": 25,
+        "missing": 0,
+        "accuracy": 0.8333
+      },
+      "totalAssetsLessCurrentLiabilities": {
+        "scored": 28,
+        "correct": 25,
+        "exact": 25,
+        "missing": 0,
+        "accuracy": 0.8929
+      },
+      "creditorsAfterOneYear": {
+        "scored": 4,
+        "correct": 4,
+        "exact": 4,
+        "missing": 0,
+        "accuracy": 1
+      },
+      "provisions": {
+        "scored": 6,
+        "correct": 6,
+        "exact": 6,
+        "missing": 0,
+        "accuracy": 1
+      },
+      "netAssets": {
+        "scored": 28,
+        "correct": 25,
+        "exact": 25,
+        "missing": 0,
+        "accuracy": 0.8929
+      },
+      "equity": {
+        "scored": 25,
+        "correct": 21,
+        "exact": 21,
+        "missing": 0,
+        "accuracy": 0.84
+      },
+      "directors": {
+        "scored": 15,
+        "correct": 14,
+        "exact": 14,
+        "missing": 0,
+        "accuracy": 0.9333
+      }
+    },
+    "meanSecondsPerDoc": 46.2,
+    "totalSeconds": 1386,
+    "promptTokens": 45670,
+    "outputTokens": 7685
+  },
+  "bestTrain": {
+    "label": "v2 train",
+    "model": "gemma4:31b",
+    "configVersion": 2,
+    "splits": [
+      "train"
+    ],
+    "documents": 30,
+    "fieldsScored": 340,
+    "fieldAccuracy": 0.9735,
+    "exactFieldAccuracy": 0.9706,
+    "documentAccuracy": 0.8,
+    "validatorPassRate": 0.9,
+    "repairRate": 0,
+    "parseFailureRate": 0,
+    "spuriousPerDoc": 0.967,
+    "perField": {
+      "companyNumber": {
+        "scored": 30,
+        "correct": 30,
+        "exact": 30,
+        "missing": 0,
+        "accuracy": 1
+      },
+      "companyName": {
+        "scored": 28,
+        "correct": 28,
+        "exact": 28,
+        "missing": 0,
+        "accuracy": 1
+      },
+      "periodEnd": {
+        "scored": 30,
+        "correct": 30,
+        "exact": 30,
+        "missing": 0,
+        "accuracy": 1
+      },
+      "averageEmployees": {
+        "scored": 17,
+        "correct": 17,
+        "exact": 17,
+        "missing": 0,
+        "accuracy": 1
+      },
+      "fixedAssets": {
+        "scored": 16,
+        "correct": 16,
+        "exact": 16,
+        "missing": 0,
+        "accuracy": 1
+      },
+      "currentAssets": {
+        "scored": 24,
+        "correct": 23,
+        "exact": 23,
+        "missing": 1,
+        "accuracy": 0.9583
+      },
+      "debtors": {
+        "scored": 10,
+        "correct": 10,
+        "exact": 10,
+        "missing": 0,
+        "accuracy": 1
+      },
+      "cashAtBank": {
+        "scored": 13,
+        "correct": 12,
+        "exact": 12,
+        "missing": 0,
+        "accuracy": 0.9231
+      },
+      "creditorsWithinOneYear": {
+        "scored": 25,
+        "correct": 25,
+        "exact": 25,
+        "missing": 0,
+        "accuracy": 1
+      },
+      "netCurrentAssets": {
+        "scored": 30,
+        "correct": 29,
+        "exact": 29,
+        "missing": 0,
+        "accuracy": 0.9667
+      },
+      "totalAssetsLessCurrentLiabilities": {
+        "scored": 29,
+        "correct": 28,
+        "exact": 28,
+        "missing": 0,
+        "accuracy": 0.9655
+      },
+      "creditorsAfterOneYear": {
+        "scored": 9,
+        "correct": 9,
+        "exact": 9,
+        "missing": 0,
+        "accuracy": 1
+      },
+      "provisions": {
+        "scored": 4,
+        "correct": 4,
+        "exact": 4,
+        "missing": 0,
+        "accuracy": 1
+      },
+      "netAssets": {
+        "scored": 28,
+        "correct": 27,
+        "exact": 27,
+        "missing": 0,
+        "accuracy": 0.9643
+      },
+      "equity": {
+        "scored": 25,
+        "correct": 24,
+        "exact": 24,
+        "missing": 0,
+        "accuracy": 0.96
+      },
+      "directors": {
+        "scored": 22,
+        "correct": 19,
+        "exact": 18,
+        "missing": 0,
+        "accuracy": 0.8636
+      }
+    },
+    "meanSecondsPerDoc": 53.7,
+    "totalSeconds": 1610,
+    "promptTokens": 55629,
+    "outputTokens": 8512
+  },
+  "bestDev": {
+    "label": "v2 dev",
+    "model": "gemma4:31b",
+    "configVersion": 2,
+    "splits": [
+      "dev"
+    ],
+    "documents": 30,
+    "fieldsScored": 340,
+    "fieldAccuracy": 0.9353,
+    "exactFieldAccuracy": 0.9353,
+    "documentAccuracy": 0.5667,
+    "validatorPassRate": 0.9333,
+    "repairRate": 0.0333,
+    "parseFailureRate": 0,
+    "spuriousPerDoc": 0.833,
+    "perField": {
+      "companyNumber": {
+        "scored": 30,
+        "correct": 30,
+        "exact": 30,
+        "missing": 0,
+        "accuracy": 1
+      },
+      "companyName": {
+        "scored": 30,
+        "correct": 30,
+        "exact": 30,
+        "missing": 0,
+        "accuracy": 1
+      },
+      "periodEnd": {
+        "scored": 30,
+        "correct": 30,
+        "exact": 30,
+        "missing": 0,
+        "accuracy": 1
+      },
+      "averageEmployees": {
+        "scored": 20,
+        "correct": 17,
+        "exact": 17,
+        "missing": 0,
+        "accuracy": 0.85
+      },
+      "profitLoss": {
+        "scored": 1,
+        "correct": 1,
+        "exact": 1,
+        "missing": 0,
+        "accuracy": 1
+      },
+      "fixedAssets": {
+        "scored": 17,
+        "correct": 17,
+        "exact": 17,
+        "missing": 0,
+        "accuracy": 1
+      },
+      "currentAssets": {
+        "scored": 27,
+        "correct": 26,
+        "exact": 26,
+        "missing": 0,
+        "accuracy": 0.963
+      },
+      "debtors": {
+        "scored": 9,
+        "correct": 9,
+        "exact": 9,
+        "missing": 0,
+        "accuracy": 1
+      },
+      "cashAtBank": {
+        "scored": 14,
+        "correct": 13,
+        "exact": 13,
+        "missing": 0,
+        "accuracy": 0.9286
+      },
+      "creditorsWithinOneYear": {
+        "scored": 26,
+        "correct": 25,
+        "exact": 25,
+        "missing": 0,
+        "accuracy": 0.9615
+      },
+      "netCurrentAssets": {
+        "scored": 30,
+        "correct": 25,
+        "exact": 25,
+        "missing": 0,
+        "accuracy": 0.8333
+      },
+      "totalAssetsLessCurrentLiabilities": {
+        "scored": 28,
+        "correct": 25,
+        "exact": 25,
+        "missing": 0,
+        "accuracy": 0.8929
+      },
+      "creditorsAfterOneYear": {
+        "scored": 4,
+        "correct": 4,
+        "exact": 4,
+        "missing": 0,
+        "accuracy": 1
+      },
+      "provisions": {
+        "scored": 6,
+        "correct": 6,
+        "exact": 6,
+        "missing": 0,
+        "accuracy": 1
+      },
+      "netAssets": {
+        "scored": 28,
+        "correct": 25,
+        "exact": 25,
+        "missing": 0,
+        "accuracy": 0.8929
+      },
+      "equity": {
+        "scored": 25,
+        "correct": 21,
+        "exact": 21,
+        "missing": 0,
+        "accuracy": 0.84
+      },
+      "directors": {
+        "scored": 15,
+        "correct": 14,
+        "exact": 14,
+        "missing": 0,
+        "accuracy": 0.9333
+      }
+    },
+    "meanSecondsPerDoc": 54.4,
+    "totalSeconds": 1633,
+    "promptTokens": 56707,
+    "outputTokens": 8548
+  },
+  "steps": [
+    {
+      "iteration": 1,
+      "candidateVersion": 1,
+      "rationale": "The errors fall into two categories: 1) Missing zeros (nulls where 0 was expected), and 2) Sign inversion for liabilities and net assets. In UK accounts, brackets '(X)' denote a negative value. However, the extractor is incorrectly treating 'Creditors' (a liability) as a negative number in the JSON, whereas the field definition explicitly asks for positive numbers for creditors. This causes a cascade of sign errors in the net asset calculations. I am adding rules to handle brackets as negatives and to ensure liabilities are returned as positive values per the schema.",
+      "guidance": [
+        "For 'creditorsWithinOneYear', 'creditorsAfterOneYear', and 'provisions', always return the absolute positive value, even if shown in brackets.",
+        "If a field is explicitly listed as 0 or '-' in the document, return 0 instead of null.",
+        "Ensure 'netCurrentAssets', 'netAssets', and 'equity' maintain their mathematical sign (negative if a liability/deficit).",
+        "Double-check that the figure extracted is from the current year column, not the comparative prior-year column.",
+        "When extracting directors, ensure all names listed in the 'Directors' or 'Officers' section are captured."
+      ],
+      "options": {
+        "repairOnValidationFailure": true,
+        "dropUngroundedNumbers": false
+      },
+      "droppedGuidance": [
+        "Treat numbers in brackets, e.g. '(1,000)', as negative values for calculation purposes."
+      ],
+      "train": 0.9735,
+      "dev": 0.9324,
+      "accepted": false,
+      "reason": "dev did not improve enough (0.9294 -> 0.9324, need +0.005)",
+      "startedAt": "2026-11-28T17:01:39.924Z",
+      "seconds": 3279
+    },
+    {
+      "iteration": 2,
+      "candidateVersion": 2,
+      "rationale": "The error analysis reveals two primary issues: 1) 'Null' values being returned for fields that are logically zero or implied by the balance sheet structure (e.g., fixedAssets: 0), and 2) a systemic sign-reversal error where the extractor is incorrectly treating bracketed figures as negative for liability fields, or conversely, failing to recognize that a bracketed 'Net Current Assets' figure is a negative value. Specifically, in the provided example, the extractor returned -5364 for fields that should have been positive, suggesting it is confused by the bracketed notation in the source text. I am enabling 'repairOnValidationFailure' to allow the model to correct these mathematical inconsistencies using the accounting checks.",
+      "guidance": [
+        "If a field is explicitly marked with a dash '-', 'nil', or '0', return 0 instead of null.",
+        "Treat figures in brackets '()' as negative numbers, unless the field definition explicitly requires a positive number.",
+        "For 'creditorsWithinOneYear', 'creditorsAfterOneYear', and 'provisions', always return the value as a positive number, regardless of brackets.",
+        "Ensure 'netCurrentAssets', 'netAssets', and 'equity' are negative if the document indicates a liability or deficit.",
+        "Verify that the extracted value is from the current financial year column and not the comparative prior-year column.",
+        "When extracting directors, capture all names listed in the directors' or officers' section of the document."
+      ],
+      "options": {
+        "repairOnValidationFailure": true,
+        "dropUngroundedNumbers": false
+      },
+      "droppedGuidance": [],
+      "train": 0.9735,
+      "dev": 0.9353,
+      "accepted": true,
+      "reason": "dev improved 0.9294 -> 0.9353",
+      "startedAt": "2026-11-28T17:56:18.694Z",
+      "seconds": 3304
+    },
+    {
+      "iteration": 3,
+      "candidateVersion": 3,
+      "rationale": "Analysis of errors shows three main issues: 1) Column misalignment (cashAtBank error), where the model picked the prior-year figure; 2) Sign inversion (netAssets/equity errors), where the model likely over-applied the 'positive number' rule or misinterpreted brackets in a way that flipped the intended accounting sign; and 3) Missing values (currentAssets error) due to poor grounding in flattened text. I have strengthened the column-selection rule, clarified the distinction between 'absolute positive' fields and 'mathematically signed' fields, and added a rule for directors to improve the lowest-performing field.",
+      "guidance": [
+        "If a field is explicitly marked with a dash '-', 'nil', or '0', return 0 instead of null.",
+        "Treat figures in brackets '()' as negative numbers, unless the field definition explicitly requires a positive number.",
+        "For 'creditorsWithinOneYear', 'creditorsAfterOneYear', and 'provisions', always return the value as a positive number, regardless of brackets.",
+        "Ensure 'netCurrentAssets', 'netAssets', and 'equity' are negative if the document indicates a liability, deficit, or uses brackets.",
+        "Strictly extract values from the current financial year column. In tables with multiple years, the current year is typically the first numeric column.",
+        "When extracting 'cashAtBank' or 'debtors', ensure the value aligns horizontally with the label and vertically within the current year's column.",
+        "Capture all names listed in the directors' or officers' section, ensuring no names are omitted.",
+        "Verify that the extracted figure exists explicitly in the text and is not a calculation or a value from a different row.",
+        "Do not apply the 'positive number' rule to any field other than creditors and provisions.",
+        "If the document text is flattened, use the proximity of labels to values and column headers to determine the correct current-year figure."
+      ],
+      "options": {
+        "repairOnValidationFailure": true,
+        "dropUngroundedNumbers": true
+      },
+      "droppedGuidance": [],
+      "train": 0.9735,
+      "dev": 0.9324,
+      "accepted": false,
+      "reason": "dev did not improve enough (0.9353 -> 0.9324, need +0.005)",
+      "startedAt": "2026-11-28T18:51:22.614Z",
+      "seconds": 3435
+    },
+    {
+      "iteration": 4,
+      "candidateVersion": 4,
+      "rationale": "Analysis of the errors shows three main failure patterns: 1) Column misalignment in flattened text (e.g., 'cashAtBank' taking the prior year value), 2) Sign inversion where the model is over-applying the 'brackets = negative' rule to fields that are already conceptually negative or where the document's layout is confusing, and 3) Missing values in sparse documents. The 'netAssets' errors suggest the model is struggling with the relationship between brackets and the field's nature. I have strengthened the column identification rule and added a specific instruction to avoid 'double-negating' values, while keeping the successful logic for creditors. I've also kept 'repairOnValidationFailure' as it is critical for catching the accounting check failures seen in the data.",
+      "guidance": [
+        "If a field is explicitly marked with a dash '-', 'nil', or '0', return 0 instead of null.",
+        "Treat figures in brackets '()' as negative numbers, unless the field definition explicitly requires a positive number.",
+        "For 'creditorsWithinOneYear', 'creditorsAfterOneYear', and 'provisions', always return the value as a positive number, regardless of brackets.",
+        "Ensure 'netCurrentAssets', 'netAssets', and 'equity' are negative if the document indicates a liability or deficit (e.g., via brackets).",
+        "Strictly extract values from the current financial year column. In tables, this is typically the first numeric column following the labels.",
+        "In flattened text, carefully map labels to the correct column by counting the numeric values in the row to avoid picking the prior-year figure.",
+        "When extracting 'cashAtBank' or 'debtors', verify the value is in the current year column and not a note reference or prior year value.",
+        "Capture all names listed in the directors' or officers' section of the document.",
+        "Do not perform calculations; extract the figure exactly as printed in the current year column.",
+        "If a value is missing from the current year column but present in the prior year, return null for the current year."
+      ],
+      "options": {
+        "repairOnValidationFailure": true,
+        "dropUngroundedNumbers": false
+      },
+      "droppedGuidance": [],
+      "train": 0.9735,
+      "dev": 0.9294,
+      "accepted": false,
+      "reason": "dev did not improve enough (0.9353 -> 0.9294, need +0.005)",
+      "startedAt": "2026-11-28T19:48:37.564Z",
+      "seconds": 3447
+    }
+  ]
+}
